@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{
+    width:1200px;height:630px;overflow:hidden;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    background:
+      radial-gradient(120% 90% at 8% -20%, #FFEEDC 0%, rgba(255,238,220,0) 55%),
+      radial-gradient(90% 80% at 100% 120%, #FBEAE0 0%, rgba(251,234,224,0) 60%),
+      linear-gradient(160deg,#FDFAF5 0%,#F7F1E7 100%);
+    display:grid;place-items:center;
+    position:relative;
+  }
+  .grid{
+    position:absolute;inset:0;
+    background-image:radial-gradient(rgba(180,74,32,.10) 1px, transparent 1px);
+    background-size:26px 26px;
+    mask-image:radial-gradient(70% 70% at 50% 40%, #000 0%, transparent 78%);
+    -webkit-mask-image:radial-gradient(70% 70% at 50% 40%, #000 0%, transparent 78%);
+  }
+  .wrap{position:relative;display:flex;align-items:center;gap:44px}
+  .mark{
+    width:132px;height:132px;border-radius:38px;
+    background:linear-gradient(148deg,#F2A463 0%,#D2592A 58%,#B0441C 100%);
+    display:grid;place-items:center;
+    box-shadow:0 34px 60px -28px rgba(210,89,42,.75), inset 0 2px 0 rgba(255,255,255,.35);
+  }
+  .mark svg{width:74px;height:74px}
+  .txt{display:flex;flex-direction:column;gap:10px}
+  .word{font-size:84px;font-weight:800;letter-spacing:-0.055em;line-height:.95;color:#1C1A17}
+  .word span{color:#D2592A}
+  .kicker{font-size:15px;font-weight:600;letter-spacing:.30em;color:#A79E8E;margin-top:2px}
+  .intro{margin-top:16px;font-size:30px;font-weight:550;color:#57534A;letter-spacing:-0.035em}
+  .handles{margin-top:22px;display:flex;gap:10px;align-items:center}
+  .pill{
+    padding:9px 16px;border-radius:999px;background:#fff;border:1px solid #EFE7DA;
+    font-size:16px;font-weight:600;color:#7C7364;letter-spacing:-0.02em;
+    box-shadow:0 2px 6px rgba(38,30,20,.04);
+  }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="mark">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20.4 3.6 3.7 10.3c-.72.29-.68 1.33.06 1.56l5.4 1.68 1.62 5.36c.22.73 1.24.8 1.56.11L20.4 3.6Z" fill="#fff"/>
+        <path d="M20.4 3.6 9.16 13.54" stroke="rgba(180,74,28,.5)" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="txt">
+      <div class="word">Korea<span>365</span></div>
+      <div class="kicker">TRAVEL · STAY · TIPS</div>
+      <div class="intro">국내·해외 여행 · 숙소 · 실전 꿀팁 비교</div>
+      <div class="handles">
+        <span class="pill">@wgsong.pro</span>
+        <span class="pill">@koreafestiver</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

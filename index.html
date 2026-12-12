@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korea365 | 무료 여행 PDF 4종 · 여행·겨울 특가</title>
+<meta name="description" content="Korea365 무료 PDF 4종(출국 체크리스트·겨울 아이랑·이탈리아 9일·취소표 타이밍)과 여행·겨울 특가 링크를 한 곳에서.">
+<meta name="theme-color" content="#FBF8F3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Korea365">
+<meta property="og:title" content="Korea365 | 무료 여행 PDF 4종 · 여행·겨울 특가">
+<meta property="og:description" content="출국 체크리스트부터 이탈리아 9일 동선까지 — 무료 PDF 4종과 여행 특가 링크.">
+<meta property="og:url" content="https://wangamsong.github.io/korea365-hub/">
+<meta property="og:image" content="https://wangamsong.github.io/korea365-hub/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D2592A'/%3E%3Ctext x='32' y='45' font-family='Helvetica,Arial,sans-serif' font-size='34' font-weight='bold' fill='%23fff' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#FBF8F3;
+    --card:#FFFFFF;
+    --ink:#1C1A17;
+    --ink2:#57534A;
+    --muted:#7D766A;
+    --line:#EEE7DB;
+    --accent:#D2592A;
+    --accent-deep:#B44A20;
+    --accent-soft:#FBEEE4;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(38,30,20,.04), 0 10px 22px -16px rgba(38,30,20,.30);
+    --shadow-hover:0 2px 4px rgba(38,30,20,.05), 0 16px 30px -18px rgba(38,30,20,.38);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0;
+    color:var(--ink);
+    background:
+      radial-gradient(135% 55% at 12% -10%, #FFF2E1 0%, rgba(255,242,225,0) 60%),
+      linear-gradient(180deg,#FDFAF5 0%, var(--bg) 30%, var(--bg) 100%);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,"Segoe UI",Roboto,sans-serif;
+    font-size:15px;
+    line-height:1.5;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+  }
+  a{-webkit-tap-highlight-color:transparent; color:inherit}
+  h1,h2,h3,h4,p,ul,ol{margin:0}
+  ul,ol{padding:0; list-style:none}
+
+  /* ── 상단 고정 공정위 문구 ── */
+  .disclosure{
+    position:sticky; top:0; z-index:30;
+    padding:6px max(14px,env(safe-area-inset-left)) 6px max(14px,env(safe-area-inset-right));
+    background:rgba(253,250,245,.94);
+    -webkit-backdrop-filter:saturate(150%) blur(8px);
+    backdrop-filter:saturate(150%) blur(8px);
+    border-bottom:1px solid rgba(232,223,208,.75);
+    font-size:10px; line-height:1.5; color:#8B8374; letter-spacing:-0.015em;
+  }
+  .disclosure span{display:flex; gap:4px; max-width:980px; margin:0 auto}
+  .disclosure b{font-weight:600; color:#A96239}
+
+  .wrap{max-width:980px; margin:0 auto; padding:0 16px calc(40px + env(safe-area-inset-bottom))}
+
+  /* ── 헤더 ── */
+  .hero{padding:30px 2px 6px; display:flex; flex-direction:column; align-items:center; text-align:center}
+  .brand{display:flex; align-items:center; gap:11px}
+  .mark{
+    width:48px;height:48px;flex:0 0 auto;border-radius:15px;
+    background:linear-gradient(148deg,#F2A463 0%,#D2592A 58%,#B0441C 100%);
+    display:grid;place-items:center;
+    box-shadow:0 10px 20px -10px rgba(210,89,42,.65), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .mark svg{width:27px;height:27px;display:block}
+  .wordmark{margin:0;font-size:29px;font-weight:800;letter-spacing:-0.05em;line-height:1}
+  .wordmark span{color:var(--accent)}
+  .kicker{margin:8px 0 0;font-size:9px;font-weight:600;letter-spacing:.24em;color:#A79E8E}
+  .intro{margin:14px 0 0;font-size:13.5px;font-weight:500;color:var(--ink2);line-height:1.6}
+
+  /* ── 섹션 머리 ── */
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:34px 3px 12px}
+  .section-head h2{margin:0;font-size:13px;font-weight:800;letter-spacing:-0.02em;color:#3E3930}
+  .section-head .update{font-size:10.5px;color:#A79E8E;letter-spacing:-0.01em;white-space:nowrap}
+
+  /* ── PDF 카드 ── */
+  .pdfs{display:grid;grid-template-columns:1fr;gap:12px}
+  .pdf-card{
+    display:flex; gap:13px; padding:12px;
+    background:var(--card); border:1px solid var(--line);
+    border-radius:var(--radius); box-shadow:var(--shadow);
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .pdf-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:#E3D8C7}
+  .thumb{
+    flex:0 0 auto; width:84px; aspect-ratio:210/297;
+    border-radius:10px; overflow:hidden; background:#F0E7D9;
+    border:1px solid #EDE3D3; display:block;
+    box-shadow:0 3px 8px -4px rgba(38,30,20,.25);
+  }
+  .thumb img{width:100%;height:100%;display:block;object-fit:cover}
+  .pbody{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+  .ptop{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .tag{
+    padding:2px 7px;border-radius:6px;background:var(--accent-soft);color:var(--accent-deep);
+    font-size:9.5px;font-weight:700;letter-spacing:-0.01em;line-height:1.5;
+  }
+  .free-tag{
+    padding:2px 6px;border-radius:6px;background:#1C1A17;color:#fff;
+    font-size:9px;font-weight:700;letter-spacing:.02em;line-height:1.5;
+  }
+  .pdf-card h3{margin:7px 0 0;font-size:15.5px;font-weight:750;letter-spacing:-0.035em;line-height:1.32}
+  .pdf-card .pdesc{margin:5px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}
+  .pmeta{margin-top:6px;font-size:10px;color:#A79E8E;letter-spacing:-0.01em}
+  .pbtns{display:flex;gap:7px;margin-top:11px}
+  .btn{
+    flex:1 1 0; display:flex;align-items:center;justify-content:center;gap:5px;
+    min-height:40px; padding:0 10px; border-radius:11px;
+    font-size:12.5px;font-weight:700;letter-spacing:-0.02em;
+    text-decoration:none; border:1px solid transparent; cursor:pointer;
+    transition:background .16s ease, border-color .16s ease, transform .12s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn.ghost{background:#fff;border-color:#E4DACA;color:#6B6458}
+  .btn.ghost:hover{border-color:#D8C9B2;background:#FDFAF5}
+  .btn.solid{background:var(--accent);color:#fff;box-shadow:0 8px 16px -10px rgba(210,89,42,.8)}
+  .btn.solid:hover{background:var(--accent-deep)}
+  .btn.wide{width:100%;min-height:46px;font-size:13.5px}
+
+  /* ── 사용법 3스텝 ── */
+  .steps{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:14px}
+  .step{
+    display:flex;gap:12px;align-items:flex-start;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+  }
+  .step .n{
+    flex:0 0 auto;width:26px;height:26px;border-radius:50%;
+    background:var(--accent-soft);color:var(--accent-deep);
+    display:grid;place-items:center;font-size:12px;font-weight:800;
+  }
+  .step h4{font-size:13.5px;font-weight:750;letter-spacing:-0.03em}
+  .step p{margin-top:3px;font-size:11.5px;color:var(--muted);line-height:1.55}
+
+  .invite{
+    position:relative; overflow:hidden;
+    padding:20px 18px 18px; border-radius:20px;
+    background:linear-gradient(158deg,#FFF8F0 0%,#FDE9D8 100%);
+    border:1px solid #F3D8BE;
+    box-shadow:0 14px 30px -22px rgba(180,74,32,.55);
+    text-align:center;
+  }
+  .invite .pill{
+    display:inline-block;padding:3px 9px;border-radius:999px;
+    background:var(--accent);color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.04em;
+  }
+  .invite h3{margin:10px 0 0;font-size:17px;font-weight:800;letter-spacing:-0.04em}
+  .invite p{margin:7px 0 0;font-size:12px;color:#7A5A46;line-height:1.6}
+  .invite .btn{margin-top:13px}
+
+  /* ── 특가 카테고리 필터 ── */
+  .filters{display:flex;gap:7px;overflow-x:auto;padding:2px 1px 6px;margin:0 -2px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;padding:7px 12px;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:#6F6A60;
+    font-family:inherit;font-size:11.5px;font-weight:650;letter-spacing:-0.01em;
+    cursor:pointer;transition:background .16s,color .16s,border-color .16s;
+  }
+  .chip:hover{border-color:#E0D3C0}
+  .chip.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+  /* ── 특가 카드 ── */
+  .deals{display:grid;grid-template-columns:1fr;gap:10px;margin-top:4px}
+  .deal a{
+    display:flex;align-items:center;gap:12px;
+    padding:11px 12px;background:#fff;border:1px solid var(--line);
+    border-radius:15px;box-shadow:var(--shadow);text-decoration:none;
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+  }
+  .deal a:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:#E3D8C7}
+  .deal .tile{
+    flex:0 0 auto;width:46px;height:46px;border-radius:13px;
+    display:grid;place-items:center;font-size:21px;line-height:1;
+    background:linear-gradient(150deg,#FFF8F0 0%,#FBEDE0 100%);
+    border:1px solid #F6E7D6;
+  }
+  .deal .body{flex:1 1 auto;min-width:0}
+  .deal .rowtop{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .deal .title{
+    display:block;margin-top:2px;font-size:13.5px;font-weight:700;
+    letter-spacing:-0.03em;line-height:1.35;color:var(--ink);
+  }
+  .deal .desc{
+    display:block;margin-top:2px;font-size:11px;color:var(--muted);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .deal .price{
+    flex:0 0 auto;text-align:right;font-size:12px;font-weight:800;
+    color:var(--accent-deep);letter-spacing:-0.02em;line-height:1.3;
+  }
+  .deal .price small{display:block;font-size:9px;font-weight:600;color:#B4AA9A;letter-spacing:0}
+  .ad{
+    padding:1px 4px;border:1px solid #E9E2D5;border-radius:5px;
+    color:#A79E8E;font-size:8.5px;font-weight:700;letter-spacing:.02em;line-height:1.5;
+  }
+
+  /* ── 채널 ── */
+  .follow{margin:34px 0 12px;text-align:center;font-size:11.5px;font-weight:600;color:#A79E8E}
+  .channels{display:flex;justify-content:center;gap:6px}
+  .channels li{flex:1 1 0;min-width:0;display:flex;justify-content:center}
+  .ch{
+    display:flex;flex-direction:column;align-items:center;gap:6px;
+    width:100%;max-width:86px;text-decoration:none;color:#6F6A60;
+  }
+  .ch .ico{
+    width:46px;height:46px;display:grid;place-items:center;border-radius:50%;
+    background:#fff;border:1px solid var(--line);
+    box-shadow:0 1px 2px rgba(38,30,20,.05);
+    transition:transform .16s ease,border-color .16s ease,color .16s ease;
+  }
+  .ch .ico svg{width:20px;height:20px;display:block;fill:currentColor}
+  .ch:hover .ico{transform:translateY(-2px);border-color:#E3D8C7;color:var(--accent)}
+  .ch b{font-size:10px;font-weight:650;color:#7C7568}
+  .ch small{font-size:9px;color:#A9A091;margin-top:-3px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+  /* ── 푸터 ── */
+  .fineprint{
+    margin:26px 0 0;padding-top:16px;border-top:1px solid var(--line);
+    font-size:9.5px;line-height:1.65;color:#A9A193;text-align:center;
+  }
+  .copyright{margin:8px 0 0;text-align:center;font-size:9.5px;color:#BBB3A5;letter-spacing:.02em}
+
+  /* ── 데스크톱 ── */
+  @media (min-width:620px){
+    .pdfs{grid-template-columns:1fr 1fr}
+    .deals{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .thumb{width:96px}
+    .hero{padding:44px 2px 10px}
+    .section-head{margin-top:40px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important; animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="disclosure" role="note" aria-label="대가성 문구">
+  <span>※ 일부 링크는 <b>쿠팡파트너스·네이버 브랜드 커넥트</b> 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20.4 3.6 3.7 10.3c-.72.29-.68 1.33.06 1.56l5.4 1.68 1.62 5.36c.22.73 1.24.8 1.56.11L20.4 3.6Z" fill="#fff"/>
+          <path d="M20.4 3.6 9.16 13.54" stroke="rgba(180,74,28,.55)" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h1 class="wordmark">Korea<span>365</span></h1>
+    </div>
+    <p class="kicker">TRAVEL · STAY · TIPS</p>
+    <p class="intro">국내·해외 여행 · 숙소 · 실전 꿀팁 비교 ✈️<br>
+      <strong>무료 PDF 4종</strong>을 받아 가시고, 여행 특가는 아래에서 골라 보세요.</p>
+  </header>
+
+  <!-- ══════════ 무료 PDF 4종 ══════════ -->
+  <section id="pdfs">
+    <div class="section-head">
+      <h2>무료 PDF 4종</h2>
+      <span class="update">미리보기 · 바로 다운로드</span>
+    </div>
+
+    <ul class="pdfs">
+      <li class="pdf-card">
+        <a class="thumb" href="preview/01-airport-checklist.html" target="_blank" rel="noopener" aria-label="출국 짐싸기 체크리스트 미리보기">
+          <img src="assets/thumbs/01-airport-checklist.jpg" alt="출국 전 3분 짐싸기 체크리스트 표지" loading="lazy" width="480" height="679">
+        </a>
+        <div class="pbody">
+          <div class="ptop"><span class="tag">01 · 출국</span><span class="free-tag">무료</span></div>
+          <h3>출국 전 3분 짐싸기 체크리스트</h3>
+          <p class="pdesc">보조배터리 100Wh·액체류 100ml·기내 보관까지. 보안검색대에서 버려지는 3가지를 정리했습니다.</p>
+          <div class="pmeta">3쪽 · A4 · 2025년 3월 표준안 반영</div>
+          <div class="pbtns">
+            <a class="btn ghost" href="preview/01-airport-checklist.html" target="_blank" rel="noopener">미리보기</a>
+            <a class="btn solid" href="assets/pdfs/01-airport-checklist.pdf" download="Korea365-출국-짐싸기-체크리스트.pdf">PDF 다운로드</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pdf-card">
+        <a class="thumb" href="preview/02-winter-family-korea.html" target="_blank" rel="noopener" aria-label="겨울 아이랑 국내여행 미리보기">
+          <img src="assets/thumbs/02-winter-family-korea.jpg" alt="겨울에 아이랑 어디 가지 표지" loading="lazy" width="480" height="679">
+        </a>
+        <div class="pbody">
+          <div class="ptop"><span class="tag">02 · 겨울</span><span class="free-tag">무료</span></div>
+          <h3>겨울, 아이랑 어디 가지</h3>
+          <p class="pdesc">온천 3곳 · 초등 스키장 3곳 · 기차 눈꽃 3곳. 가격과 운영 조건까지 같은 기준으로 비교했습니다.</p>
+          <div class="pmeta">5쪽 · A4 · 9곳 비교표</div>
+          <div class="pbtns">
+            <a class="btn ghost" href="preview/02-winter-family-korea.html" target="_blank" rel="noopener">미리보기</a>
+            <a class="btn solid" href="assets/pdfs/02-winter-family-korea.pdf" download="Korea365-겨울-아이랑-국내여행.pdf">PDF 다운로드</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pdf-card">
+        <a class="thumb" href="preview/03-italy-9days-guide.html" target="_blank" rel="noopener" aria-label="이탈리아 9일 가이드 미리보기">
+          <img src="assets/thumbs/03-italy-9days-guide.jpg" alt="로맨틱 이탈리아 9일 가이드 표지" loading="lazy" width="480" height="679">
+        </a>
+        <div class="pbody">
+          <div class="ptop"><span class="tag">03 · 이탈리아</span><span class="free-tag">무료</span></div>
+          <h3>로맨틱 이탈리아 9일</h3>
+          <p class="pdesc">2월 출발 7박 9일, 핵심 동선과 항공·가격·포함 내역, 2월 준비물과 현지 경비까지.</p>
+          <div class="pmeta">4쪽 · A4 · 일정표 포함</div>
+          <div class="pbtns">
+            <a class="btn ghost" href="preview/03-italy-9days-guide.html" target="_blank" rel="noopener">미리보기</a>
+            <a class="btn solid" href="assets/pdfs/03-italy-9days-guide.pdf" download="Korea365-이탈리아-9일-가이드.pdf">PDF 다운로드</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pdf-card">
+        <a class="thumb" href="preview/04-cancel-ticket-timing.html" target="_blank" rel="noopener" aria-label="취소표 황금 타이밍 미리보기">
+          <img src="assets/thumbs/04-cancel-ticket-timing.jpg" alt="연말 KTX 취소표 타이밍 표지" loading="lazy" width="480" height="679">
+        </a>
+        <div class="pbody">
+          <div class="ptop"><span class="tag">04 · 연말</span><span class="free-tag">무료</span></div>
+          <h3>연말 KTX·숙소 취소표 타이밍</h3>
+          <p class="pdesc">결제기한 10분·주말 3시간 전·연말 반환 폭증. 매진이어도 잡는 세 가지 순간.</p>
+          <div class="pmeta">4쪽 · A4 · 코레일 규정 기준</div>
+          <div class="pbtns">
+            <a class="btn ghost" href="preview/04-cancel-ticket-timing.html" target="_blank" rel="noopener">미리보기</a>
+            <a class="btn solid" href="assets/pdfs/04-cancel-ticket-timing.pdf" download="Korea365-취소표-타이밍.pdf">PDF 다운로드</a>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ══════════ 사용법 3스텝 ══════════ -->
+  <section id="how">
+    <div class="section-head">
+      <h2>사용법 3스텝</h2>
+      <span class="update">받고 → 저장하고 → 여행에서 꺼내 보세요</span>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <div>
+          <h4>PDF 받기</h4>
+          <p>위 카드에서 <b>PDF 다운로드</b>를 누르면 바로 저장됩니다. 미리보기로 내용을 먼저 볼 수 있어요.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <div>
+          <h4>휴대폰에 저장</h4>
+          <p>다운로드 폴더나 '파일' 앱에 두고, 여행 전날·공항에서 바로 꺼내 보세요.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <div>
+          <h4>필요한 특가만</h4>
+          <p>아래 특가에서 카테고리를 골라 확인하세요. 가격은 예약 시점에 따라 달라집니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="invite">
+      <span class="pill">선착순 5명 한정</span>
+      <h3>AI 비서 '피클' 무료 초대</h3>
+      <p>여행 일정·예약·짐 목록까지 대신 정리해 주는 AI 비서입니다.<br>초대 링크로 시작하면 무료로 쓸 수 있어요.</p>
+      <a class="btn solid wide" href="https://pickle.com/i/ZLSV6CZGB649" target="_blank" rel="noopener">무료 초대 받기 →</a>
+    </div>
+  </section>
+
+  <!-- ══════════ 여행·겨울 특가 ══════════ -->
+  <section id="deals">
+    <div class="section-head">
+      <h2>여행 · 겨울 특가</h2>
+      <span class="update">제휴 링크 · 가격 변동 있음</span>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="특가 카테고리">
+      <button class="chip is-on" data-filter="all" type="button">전체</button>
+      <button class="chip" data-filter="italy" type="button">이탈리아</button>
+      <button class="chip" data-filter="japan" type="button">일본</button>
+      <button class="chip" data-filter="onsen" type="button">온천</button>
+      <button class="chip" data-filter="ski" type="button">스키·눈꽃</button>
+    </div>
+
+    <ul class="deals" id="dealList">
+      <li class="deal" data-cat="italy">
+        <a href="https://naver.me/GsBt63NC" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🏛️</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">이탈리아</span><span class="ad">제휴</span></span>
+            <span class="title">로맨틱 이탈리아 7박 9일</span>
+            <span class="desc">대한항공 직항 · 콜로세움 내부 · 베니스 본섬</span>
+          </span>
+          <span class="price">298만 원대<small>1인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="japan">
+        <a href="https://naver.me/GtYExrIT" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">❄️</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">삿포로</span><span class="ad">제휴</span></span>
+            <span class="title">부산출발 삿포로 3박 4일</span>
+            <span class="desc">일정 한눈에 · 네이버 여행</span>
+          </span>
+          <span class="price">3박 4일<small>패키지</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="japan">
+        <a href="https://link.coupang.com/a/jnLr0BoFuS" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🗾</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">북해도</span><span class="ad">제휴</span></span>
+            <span class="title">북해도 패키지 · 겨울 특가</span>
+            <span class="desc">쿠팡 · 겨울 시즌 상품</span>
+          </span>
+          <span class="price">특가<small>쿠팡</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="onsen">
+        <a href="https://link.coupang.com/a/jn9sgFjPVs" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">♨️</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">온천</span><span class="ad">제휴</span></span>
+            <span class="title">포천 신북온천 스파 이용권</span>
+            <span class="desc">대소공통 · 찜질방 미포함 · ~2027.1.31</span>
+          </span>
+          <span class="price">15,000원<small>1인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="onsen">
+        <a href="https://link.coupang.com/a/jn9tFdaOya" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🛏️</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">온천</span><span class="ad">제휴</span></span>
+            <span class="title">충주 수안보 파크호텔</span>
+            <span class="desc">수안보 온천수 · 1박으로 쉬는 쪽</span>
+          </span>
+          <span class="price">274,000원<small>1박</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="onsen">
+        <a href="https://link.coupang.com/a/jn9uPlyDYG" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">💦</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">온천</span><span class="ad">제휴</span></span>
+            <span class="title">대구 스파밸리 겨울온천수 이용권</span>
+            <span class="desc">야외 노천탕·유수풀 · 12/21부터 매일</span>
+          </span>
+          <span class="price">15,900원~<small>소인 오후권</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="ski">
+        <a href="https://link.coupang.com/a/jn9zxfQvpQ" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">⛄</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">스키</span><span class="ad">제휴</span></span>
+            <span class="title">오크밸리 눈놀이동산 입장권</span>
+            <span class="desc">쿠키런 스위트랜드 · 12/24부터 사용</span>
+          </span>
+          <span class="price">25,500원~<small>27% 할인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="ski">
+        <a href="https://link.coupang.com/a/jn9yE0K4js" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🎿</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">스키</span><span class="ad">제휴</span></span>
+            <span class="title">하이원 리조트 리프트권</span>
+            <span class="desc">기간A 3시간권 · 초급 제우스Ⅰ 2,328m</span>
+          </span>
+          <span class="price">42,900원~<small>35% 할인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="ski">
+        <a href="https://link.coupang.com/a/jn9xC0uPTx" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🏔️</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">스키</span><span class="ad">제휴</span></span>
+            <span class="title">오크밸리 주중 시즌권</span>
+            <span class="desc">주중 무제한 · 12/24부터 사용</span>
+          </span>
+          <span class="price">110,000원<small>67% 할인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="ski">
+        <a href="https://link.coupang.com/a/jn9Bp64loW" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🚂</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">눈꽃</span><span class="ad">제휴</span></span>
+            <span class="title">봉화 눈꽃열차 · 산타마을 + 부석사</span>
+            <span class="desc">백두대간 협곡열차 당일 코스</span>
+          </span>
+          <span class="price">110,000원<small>소인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="ski">
+        <a href="https://link.coupang.com/a/jn9CiBeLZc" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🧊</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">눈꽃</span><span class="ad">제휴</span></span>
+            <span class="title">2027 태백 눈꽃축제 기차여행</span>
+            <span class="desc">1/30~2/9 · 눈조각 야간 전시</span>
+          </span>
+          <span class="price">79,000원<small>소인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="ski">
+        <a href="https://link.coupang.com/a/jn9DbGlVqC" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="tile" aria-hidden="true">🌲</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">눈꽃</span><span class="ad">제휴</span></span>
+            <span class="title">KTX 덕유산 향적봉 곤도라 트래킹</span>
+            <span class="desc">매일 출발확정 · 상고대 능선</span>
+          </span>
+          <span class="price">109,000원<small>소인</small></span>
+        </a>
+      </li>
+
+      <li class="deal" data-cat="onsen">
+        <a href="https://it-concierge00.tistory.com/5" target="_blank" rel="noopener noreferrer">
+          <span class="tile" aria-hidden="true">📝</span>
+          <span class="body">
+            <span class="rowtop"><span class="tag">읽을거리</span></span>
+            <span class="title">겨울에 아이랑 갈 온천 3곳 가격 총정리</span>
+            <span class="desc">티스토리 · 비교표와 주의사항</span>
+          </span>
+          <span class="price">글 보기<small>무료</small></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p class="follow">채널에서 더 많은 여행 꿀팁을 만나보세요</p>
+    <ul class="channels">
+      <li><a class="ch" href="https://www.youtube.com/channel/UCaN7si_XaojQ3foxz9w0oZA" target="_blank" rel="noopener noreferrer" aria-label="유튜브 Korea365">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>
+        <b>유튜브</b><small>Korea365</small>
+      </a></li>
+      <li><a class="ch" href="https://www.instagram.com/wgsong.pro/" target="_blank" rel="noopener noreferrer" aria-label="인스타 @wgsong.pro">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>
+        <b>인스타</b><small>@wgsong.pro</small>
+      </a></li>
+      <li><a class="ch" href="https://www.threads.com/@wgsong.pro" target="_blank" rel="noopener noreferrer" aria-label="쓰레드 @wgsong.pro">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></span>
+        <b>쓰레드</b><small>@wgsong.pro</small>
+      </a></li>
+      <li><a class="ch" href="https://www.tiktok.com/@koreafestiver" target="_blank" rel="noopener noreferrer" aria-label="틱톡 @koreafestiver">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>
+        <b>틱톡</b><small>@koreafestiver</small>
+      </a></li>
+      <li><a class="ch" href="https://it-concierge00.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리 it-concierge00">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 3a3 3 0 1 0 6 0 3 3 0 0 0-6 0m9 18a3 3 0 1 0 6 0 3 3 0 0 0-6 0m0-9a3 3 0 1 0 6 0 3 3 0 0 0-6 0m0-9a3 3 0 1 0 6 0 3 3 0 0 0-6 0m9 0a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/></svg></span>
+        <b>티스토리</b><small>it-concierge00</small>
+      </a></li>
+    </ul>
+
+    <p class="fineprint">※ 일부 링크는 쿠팡파트너스·네이버 브랜드 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
+      가격·일정·운영 시간은 예약 시점과 시설 사정에 따라 달라질 수 있습니다.</p>
+    <p class="copyright">© 2026 Korea365</p>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var chips = document.querySelectorAll('.chip');
+    var deals = document.querySelectorAll('#dealList .deal');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var f = chip.dataset.filter;
+        chips.forEach(function (c) { c.classList.toggle('is-on', c === chip); });
+        deals.forEach(function (d) {
+          d.hidden = !(f === 'all' || d.dataset.cat === f);
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

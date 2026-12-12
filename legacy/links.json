@@ -1,0 +1,98 @@
+{
+  "brand": {
+    "name": "Korea365",
+    "kicker": "TRAVEL · STAY · TIPS",
+    "intro": "국내·해외 여행 · 숙소 · 실전 꿀팁 비교 ✈️",
+    "disclosure": "※ 일부 링크는 쿠팡파트너스·네이버 브랜드 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "updated": "2026-12-12"
+  },
+  "links": [
+    {
+      "id": "italy-9days",
+      "emoji": "🏛️",
+      "tag": "특가",
+      "title": "로맨틱 이탈리아 7박 9일",
+      "desc": "대한항공 직항 · 298만 원대",
+      "url": "https://naver.me/GsBt63NC",
+      "sponsored": true,
+      "featured": true
+    },
+    {
+      "id": "onsen-1",
+      "emoji": "♨️",
+      "tag": "1탄",
+      "title": "겨울에 아이랑 갈 국내 온천 3곳 가격 총정리",
+      "desc": "티스토리 · 3곳 비교 정리",
+      "url": "https://it-concierge00.tistory.com/5",
+      "sponsored": true
+    },
+    {
+      "id": "sapporo-4days",
+      "emoji": "❄️",
+      "tag": "삿포로",
+      "title": "부산출발 삿포로 3박 4일 한번에 다보는 일정",
+      "desc": "네이버 여행 · 일정 한눈에",
+      "url": "https://naver.me/GtYExrIT",
+      "sponsored": true
+    },
+    {
+      "id": "ktx-cancel",
+      "emoji": "🚄",
+      "tag": "꿀팁",
+      "title": "연말 KTX·숙소 취소표 풀리는 타이밍 3가지",
+      "desc": "인스타 릴스 · 30초 요약",
+      "url": "https://www.instagram.com/p/Dg08eT8gEd3/",
+      "sponsored": false
+    },
+    {
+      "id": "ai-agent-pickle",
+      "emoji": "🤖",
+      "tag": "AI 다큐",
+      "title": "AI Agent 피클 초대코드 (선착순 5명)",
+      "desc": "무료 초대 링크",
+      "url": "https://pickle.com/i/ZLSV6CZGB649",
+      "sponsored": false
+    },
+    {
+      "id": "naver-blog",
+      "emoji": "📚",
+      "tag": "블로그",
+      "title": "Korea365 네이버 블로그 전체 보기",
+      "desc": "여행 리뷰 · 꿀팁 모아보기",
+      "url": "https://m.blog.naver.com/patentsong/224512683247",
+      "sponsored": false
+    }
+  ],
+  "channels": [
+    {
+      "icon": "youtube",
+      "name": "유튜브",
+      "handle": "Korea365",
+      "url": "https://www.youtube.com/channel/UCaN7si_XaojQ3foxz9w0oZA"
+    },
+    {
+      "icon": "instagram",
+      "name": "인스타",
+      "handle": "@wgsong.pro",
+      "url": "https://www.instagram.com/wgsong.pro/"
+    },
+    {
+      "icon": "tiktok",
+      "name": "틱톡",
+      "handle": "@koreafestiver",
+      "url": "https://www.tiktok.com/@koreafestiver"
+    },
+    {
+      "icon": "threads",
+      "name": "쓰레드",
+      "handle": "@wgsong.pro",
+      "url": "https://www.threads.com/@wgsong.pro"
+    },
+    {
+      "icon": "tistory",
+      "name": "티스토리",
+      "handle": "it-concierge00",
+      "url": "https://it-concierge00.tistory.com"
+    }
+  ]
+}
