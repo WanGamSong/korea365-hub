@@ -83,6 +83,16 @@
   .kicker{margin:8px 0 0;font-size:9px;font-weight:600;letter-spacing:.24em;color:#A79E8E}
   .intro{margin:14px 0 0;font-size:13.5px;font-weight:500;color:var(--ink2);line-height:1.6}
 
+  .stats{display:flex;gap:8px;margin:18px 0 0;width:100%;max-width:430px}
+  .stats div{flex:1 1 0;background:#fff;border:1px solid var(--line);border-radius:13px;padding:9px 6px;text-align:center;box-shadow:var(--shadow)}
+  .stats b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-0.04em;color:var(--ink);line-height:1.2}
+  .stats span{display:block;margin-top:2px;font-size:9.5px;color:var(--muted)}
+
+  /* ── PDF 수록 내용 ── */
+  .plist{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
+  .plist li{position:relative;padding-left:11px;font-size:11px;color:#6F6A60;line-height:1.45}
+  .plist li::before{content:"";position:absolute;left:2px;top:5.5px;width:4px;height:4px;border-radius:50%;background:#D9C4AE}
+
   /* ── 섹션 머리 ── */
   .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:34px 3px 12px}
   .section-head h2{margin:0;font-size:13px;font-weight:800;letter-spacing:-0.02em;color:#3E3930}
@@ -269,13 +279,18 @@
     </div>
     <p class="kicker">TRAVEL · STAY · TIPS</p>
     <p class="intro">국내·해외 여행 · 숙소 · 실전 꿀팁 비교 ✈️<br>
-      <strong>무료 PDF 4종</strong>을 받아 가시고, 여행 특가는 아래에서 골라 보세요.</p>
+      가격·규정·동선까지 담은 <strong>실전 가이드 PDF 4종(총 21쪽)</strong>을 무료로 받아 가세요.</p>
+    <div class="stats">
+      <div><b>4종</b><span>무료 PDF</span></div>
+      <div><b>21쪽</b><span>실전 가이드</span></div>
+      <div><b>0원</b><span>결제 없음</span></div>
+    </div>
   </header>
 
   <!-- ══════════ 무료 PDF 4종 ══════════ -->
   <section id="pdfs">
     <div class="section-head">
-      <h2>무료 PDF 4종</h2>
+      <h2>무료 PDF 4종 · 총 21쪽</h2>
       <span class="update">미리보기 · 바로 다운로드</span>
     </div>
 
@@ -288,7 +303,12 @@
           <div class="ptop"><span class="tag">01 · 출국</span><span class="free-tag">무료</span></div>
           <h3>출국 전 3분 짐싸기 체크리스트</h3>
           <p class="pdesc">보조배터리 100Wh·액체류 100ml·기내 보관까지. 보안검색대에서 버려지는 3가지를 정리했습니다.</p>
-          <div class="pmeta">3쪽 · A4 · 2025년 3월 표준안 반영</div>
+          <div class="pmeta">5쪽 · A4 · 1.1MB · 2025년 3월 표준안 반영</div>
+          <ul class="plist">
+              <li>보조배터리 <b>Wh 계산법</b> + 물품별 반입 표</li>
+              <li>출국 당일 <b>타임라인</b> (D-1~탑승)</li>
+              <li>7일 짐 목록 + 인쇄용 체크리스트</li>
+            </ul>
           <div class="pbtns">
             <a class="btn ghost" href="preview/01-airport-checklist.html" target="_blank" rel="noopener">미리보기</a>
             <a class="btn solid" href="assets/pdfs/01-airport-checklist.pdf" download="Korea365-출국-짐싸기-체크리스트.pdf">PDF 다운로드</a>
@@ -304,7 +324,12 @@
           <div class="ptop"><span class="tag">02 · 겨울</span><span class="free-tag">무료</span></div>
           <h3>겨울, 아이랑 어디 가지</h3>
           <p class="pdesc">온천 3곳 · 초등 스키장 3곳 · 기차 눈꽃 3곳. 가격과 운영 조건까지 같은 기준으로 비교했습니다.</p>
-          <div class="pmeta">5쪽 · A4 · 9곳 비교표</div>
+          <div class="pmeta">6쪽 · A4 · 0.9MB · 9곳 비교표</div>
+          <ul class="plist">
+              <li>겨울 9곳(온천·스키·눈꽃) <b>총정리 비교표</b></li>
+              <li>곳별 가격·휴무·사용 시작일</li>
+              <li>3인 가족 <b>비용 계산 예시</b> + 준비물</li>
+            </ul>
           <div class="pbtns">
             <a class="btn ghost" href="preview/02-winter-family-korea.html" target="_blank" rel="noopener">미리보기</a>
             <a class="btn solid" href="assets/pdfs/02-winter-family-korea.pdf" download="Korea365-겨울-아이랑-국내여행.pdf">PDF 다운로드</a>
@@ -320,7 +345,12 @@
           <div class="ptop"><span class="tag">03 · 이탈리아</span><span class="free-tag">무료</span></div>
           <h3>로맨틱 이탈리아 9일</h3>
           <p class="pdesc">2월 출발 7박 9일, 핵심 동선과 항공·가격·포함 내역, 2월 준비물과 현지 경비까지.</p>
-          <div class="pmeta">4쪽 · A4 · 일정표 포함</div>
+          <div class="pmeta">5쪽 · A4 · 1.2MB · 일정표 포함</div>
+          <ul class="plist">
+              <li>7박 9일 <b>일정표·이동 시간</b></li>
+              <li>항공·가격·포함/불포함 정리</li>
+              <li>결제 전 체크 12 + <b>1인 총비용</b></li>
+            </ul>
           <div class="pbtns">
             <a class="btn ghost" href="preview/03-italy-9days-guide.html" target="_blank" rel="noopener">미리보기</a>
             <a class="btn solid" href="assets/pdfs/03-italy-9days-guide.pdf" download="Korea365-이탈리아-9일-가이드.pdf">PDF 다운로드</a>
@@ -336,7 +366,12 @@
           <div class="ptop"><span class="tag">04 · 연말</span><span class="free-tag">무료</span></div>
           <h3>연말 KTX·숙소 취소표 타이밍</h3>
           <p class="pdesc">결제기한 10분·주말 3시간 전·연말 반환 폭증. 매진이어도 잡는 세 가지 순간.</p>
-          <div class="pmeta">4쪽 · A4 · 코레일 규정 기준</div>
+          <div class="pmeta">5쪽 · A4 · 1.2MB · 코레일 규정 기준</div>
+          <ul class="plist">
+              <li>취소표 골든타임 3 + <b>위약금 표</b></li>
+              <li>숙소 취소 조건·<b>12월 캘린더</b></li>
+              <li>매진 시 <b>30분 루틴</b> + FAQ</li>
+            </ul>
           <div class="pbtns">
             <a class="btn ghost" href="preview/04-cancel-ticket-timing.html" target="_blank" rel="noopener">미리보기</a>
             <a class="btn solid" href="assets/pdfs/04-cancel-ticket-timing.pdf" download="Korea365-취소표-타이밍.pdf">PDF 다운로드</a>
