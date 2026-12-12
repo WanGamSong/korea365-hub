@@ -1,5 +1,8 @@
 # Korea365 허브 v2 — 무료 PDF 4종 + 제휴 수익 허브
 
+**배포 주소:** https://wangamsong.github.io/korea365-hub/  
+**저장소:** https://github.com/WanGamSong/korea365-hub (public, GitHub Pages · main / root)
+
 인스타 `@wgsong.pro` · 틱톡 `@koreafestiver` · 유튜브 `Korea365` · 쓰레드 `@wgsong.pro` · 티스토리 프로필에 넣는 **정적 페이지**입니다.
 서버·프레임워크 없이 그대로 GitHub Pages(또는 Cloudflare Pages / Netlify)에 올리면 동작합니다.
 
