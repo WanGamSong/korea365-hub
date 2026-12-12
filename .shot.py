@@ -1,4 +1,4 @@
-"""Korea365 허브 미리보기 캡처 (로컬 chromium에 필요한 라이브러리는 .cache/chlibs 사용).
+"""wgsong.pro 허브 미리보기 캡처 (로컬 chromium에 필요한 라이브러리는 .cache/chlibs 사용).
 
     export LD_LIBRARY_PATH=/workspace/.cache/chlibs/usr/lib/x86_64-linux-gnu
     python3 hub/korea365/.shot.py

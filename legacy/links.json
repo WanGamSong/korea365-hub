@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Korea365",
+    "name": "wgsong.pro",
     "kicker": "TRAVEL · STAY · TIPS",
     "intro": "국내·해외 여행 · 숙소 · 실전 꿀팁 비교 ✈️",
     "disclosure": "※ 일부 링크는 쿠팡파트너스·네이버 브랜드 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
@@ -57,7 +57,7 @@
       "id": "naver-blog",
       "emoji": "📚",
       "tag": "블로그",
-      "title": "Korea365 네이버 블로그 전체 보기",
+      "title": "wgsong.pro 네이버 블로그 전체 보기",
       "desc": "여행 리뷰 · 꿀팁 모아보기",
       "url": "https://m.blog.naver.com/patentsong/224512683247",
       "sponsored": false
@@ -67,7 +67,7 @@
     {
       "icon": "youtube",
       "name": "유튜브",
-      "handle": "Korea365",
+      "handle": "wgsong.pro",
       "url": "https://www.youtube.com/channel/UCaN7si_XaojQ3foxz9w0oZA"
     },
     {

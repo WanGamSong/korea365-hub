@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Korea365 무료 PDF 4종 빌드 스크립트.
+"""wgsong.pro 무료 PDF 4종 빌드 스크립트.
 
 pdf-src/*.html  →  assets/pdfs/*.pdf  (A4, Chromium 인쇄)
                 →  assets/preview/*.jpg (쪽별 미리보기 이미지)

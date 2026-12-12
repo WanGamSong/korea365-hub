@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Korea365 프로필 허브 — 링크 데이터를 index.html에 주입하는 빌드 스크립트.
+"""wgsong.pro 프로필 허브 — 링크 데이터를 index.html에 주입하는 빌드 스크립트.
 
 사용법:
     python3 build.py            # links.json → index.html 동기화

@@ -25,7 +25,7 @@ DOCS = [
         "cat": "출국",
         "title": "출국 전 3분 짐싸기 체크리스트",
         "lead": "보조배터리·액체류·기내 보관 — 공항에서 버려지는 3가지를 2025년 3월 표준안 기준으로 정리했습니다.",
-        "file": "Korea365-출국-짐싸기-체크리스트.pdf",
+        "file": "wgsong.pro-출국-짐싸기-체크리스트.pdf",
     },
     {
         "id": "02-winter-family-korea",
@@ -33,7 +33,7 @@ DOCS = [
         "cat": "겨울",
         "title": "겨울, 아이랑 어디 가지",
         "lead": "온천 3곳 · 초등 스키장 3곳 · 기차 눈꽃 3곳. 가격과 운영 조건까지 같은 기준으로 비교했습니다.",
-        "file": "Korea365-겨울-아이랑-국내여행.pdf",
+        "file": "wgsong.pro-겨울-아이랑-국내여행.pdf",
     },
     {
         "id": "03-italy-9days-guide",
@@ -41,7 +41,7 @@ DOCS = [
         "cat": "이탈리아",
         "title": "로맨틱 이탈리아 9일",
         "lead": "2월 출발 7박 9일 — 핵심 동선, 항공·가격·포함 내역, 2월 준비물과 현지 경비.",
-        "file": "Korea365-이탈리아-9일-가이드.pdf",
+        "file": "wgsong.pro-이탈리아-9일-가이드.pdf",
     },
     {
         "id": "04-cancel-ticket-timing",
@@ -49,7 +49,7 @@ DOCS = [
         "cat": "연말",
         "title": "연말 KTX·숙소 취소표 타이밍",
         "lead": "결제기한 10분 · 주말 3시간 전 · 연말 반환 폭증 — 매진이어도 잡는 세 가지 순간.",
-        "file": "Korea365-취소표-타이밍.pdf",
+        "file": "wgsong.pro-취소표-타이밍.pdf",
     },
 ]
 
@@ -58,7 +58,7 @@ TPL = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} 미리보기 | Korea365 무료 PDF {no}</title>
+<title>{title} 미리보기 | wgsong.pro 무료 PDF {no}</title>
 <meta name="description" content="{lead}">
 <meta name="theme-color" content="#FBF8F3">
 <meta name="robots" content="noindex">
@@ -139,7 +139,7 @@ TPL = """<!DOCTYPE html>
     <a class="btn solid" href="../assets/pdfs/{pid}.pdf" download="{file}">PDF 다운로드 ({size}MB)</a>
   </div>
   <a class="back" href="../index.html">← 무료 PDF 4종 전체 보기</a>
-  <p class="fine">Korea365 · 국내·해외 여행 · 숙소 · 실전 꿀팁 비교 · @wgsong.pro</p>
+  <p class="fine">wgsong.pro · 국내·해외 여행 · 숙소 · 실전 꿀팁 비교 · @wgsong.pro</p>
 </div>
 </body>
 </html>
