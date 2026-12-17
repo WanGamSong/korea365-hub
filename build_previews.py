@@ -51,6 +51,14 @@ DOCS = [
         "lead": "결제기한 10분 · 주말 3시간 전 · 연말 반환 폭증 — 매진이어도 잡는 세 가지 순간.",
         "file": "wgsong.pro-취소표-타이밍.pdf",
     },
+    {
+        "id": "05-taxfree-refund",
+        "no": "05",
+        "cat": "쇼핑",
+        "title": "일본·유럽 면세 환급 체크리스트",
+        "lead": "공항 동선 4단계 · 나라별 최소 구매액 · 환급금을 날리는 3가지 실수 · 출국 전 체크리스트.",
+        "file": "wgsong.pro-면세환급-체크리스트.pdf",
+    },
 ]
 
 TPL = """<!DOCTYPE html>
@@ -138,7 +146,7 @@ TPL = """<!DOCTYPE html>
     <p>다운로드한 PDF는 '파일' 앱에서 열립니다. 여행 전날·공항에서 바로 꺼내 보세요.</p>
     <a class="btn solid" href="../assets/pdfs/{pid}.pdf" download="{file}">PDF 다운로드 ({size}MB)</a>
   </div>
-  <a class="back" href="../index.html">← 무료 PDF 4종 전체 보기</a>
+  <a class="back" href="../index.html">← 무료 PDF 5종 전체 보기</a>
   <p class="fine">wgsong.pro · 국내·해외 여행 · 숙소 · 실전 꿀팁 비교 · @wgsong.pro</p>
 </div>
 </body>
