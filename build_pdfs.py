@@ -25,6 +25,7 @@ DOCS = [
     "03-italy-9days-guide",
     "04-cancel-ticket-timing",
     "05-taxfree-refund",
+    "06-customs-declaration",
 ]
 
 DPI = 132          # 미리보기 해상도 (A4 폭 ≈ 1090px)

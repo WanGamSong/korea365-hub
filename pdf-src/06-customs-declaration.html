@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>입국 세관 신고 체크리스트 | wgsong.pro</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .cover .band { height: 118mm; }
+  .tl3 { margin: 4mm 0 0; padding: 0; list-style: none; }
+  .tl3 li { display: flex; gap: 4mm; padding: 2.2mm 0; border-bottom: 0.6pt solid #EDE3D4; }
+  .tl3 li:last-child { border-bottom: 0; }
+  .tl3 .n { flex: 0 0 7mm; font-size: 12pt; font-weight: 800; color: var(--accent-deep); }
+  .tl3 .d { flex: 1 1 auto; font-size: 9.2pt; color: var(--ink2); line-height: 1.5; }
+  .tl3 .d b { color: var(--ink); }
+  .tw { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 4mm; }
+  .tw .box { background: #fff; border: 0.6pt solid var(--line); border-radius: 3mm; padding: 3.4mm 3.8mm; }
+  .tw h5 { margin: 0 0 1.6mm; font-size: 9.8pt; font-weight: 800; }
+  .tw ul { margin: 0; padding: 0; list-style: none; }
+  .tw li { position: relative; padding-left: 4mm; margin-bottom: 1.2mm; font-size: 9.1pt; color: var(--ink2); line-height: 1.5; }
+  .tw li::before { content: ""; position: absolute; left: 0.4mm; top: 1.9mm; width: 1.4mm; height: 1.4mm; border-radius: 50%; background: #D9C8B2; }
+  .tw li b { color: var(--ink); }
+</style>
+</head>
+<body>
+
+<!-- ══════════ 표지 ══════════ -->
+<section class="page cover">
+  <div class="ghost">06</div>
+  <div class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20.4 3.6 3.7 10.3c-.72.29-.68 1.33.06 1.56l5.4 1.68 1.62 5.36c.22.73 1.24.8 1.56.11L20.4 3.6Z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="wm">wgsong<em>.pro</em></span>
+    </div>
+    <span class="free">무료 배포</span>
+  </div>
+
+  <div class="hero-txt">
+    <p class="cat">해외여행 · 입국 세관</p>
+    <h1>돌아올 때 800달러,<br>세관에 신고해야 합니다</h1>
+    <p class="sub">면세점에서 산 것도 합계에 들어가고, 가족이 나눠 산 물건 하나는 쪼갤 수 없습니다.<br>
+      2026년 12월 기준 관세청 고시로 정리했습니다.</p>
+    <ul class="keys">
+      <li><b>1인 800달러</b><span>면세점 구매 포함</span></li>
+      <li><b>물건 하나</b><span>가족도 못 쪼갬</span></li>
+      <li><b>자진신고 30%</b><span>미신고는 40~60%</span></li>
+    </ul>
+    <ul class="toc">
+      <li><b>01</b> 면세 범위와 별도 한도 <span>2쪽</span></li>
+      <li><b>02</b> 세금은 초과분에만 <span>2쪽</span></li>
+      <li><b>03</b> 자진신고 vs 가산세 <span>3쪽</span></li>
+      <li><b>04</b> 입국 전 체크리스트 <span>3쪽</span></li>
+    </ul>
+  </div>
+
+  <div class="band">
+    <img src="img/06-cover.jpg" alt="입국장으로 향하는 여행객들">
+    <div class="veil"></div>
+    <div class="cap">
+      <span class="big">영수증 합계부터,<br>한 번 세어 보세요.</span>
+      <span class="small">wgsong.pro 무료 PDF 06<br>2026.12 기준</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 2쪽 · 면세 범위 + 세액 계산 ══════════ -->
+<section class="page">
+  <div class="pad">
+    <div class="doc-head">
+      <span class="wordmark">wgsong<em>.pro</em></span>
+      <span class="doc-tag">입국 세관 체크리스트</span>
+    </div>
+
+    <div class="p-head">
+      <p class="p-eyebrow">01 · Allowance</p>
+      <h2 class="p-title">면세는 1인 800달러,<br>합계로 봅니다</h2>
+      <p class="p-lead">여행자 휴대품의 과세가격 합계가 미화 800달러를 넘으면 신고 대상입니다. 공항 면세점, 시내 면세점, 입국장 면세점에서 산 것도 모두 합산됩니다.</p>
+    </div>
+
+    <table class="t small" style="margin-top:4mm">
+      <thead>
+        <tr><th style="width:34mm">품목</th><th>면세 범위 (1인)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>일반 물품</strong></td><td>과세가격 합계 <strong>미화 800달러 이하</strong> (면세점 구매 포함)</td></tr>
+        <tr><td><strong>술</strong></td><td>합계 <strong>2리터 이하</strong>이면서 총 가격 <strong>400달러 이하</strong></td></tr>
+        <tr><td><strong>담배</strong></td><td><strong>200개비</strong> (전자담배 니코틴 용액 20ml)</td></tr>
+        <tr><td><strong>향수</strong></td><td><strong>100ml</strong></td></tr>
+        <tr><td><strong>농축수산물</strong></td><td>총량 40kg 이내, 전체 해외취득가격 <strong>10만 원 이내</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout" style="margin-top:4mm">
+      <span class="t-label">가족 동반 시</span>
+      동반가족이 <b>800달러를 넘는 물건 1개(1세트)</b>를 함께 사 왔다면, <b>한 사람이 반입한 것으로 봅니다.</b> 1,200달러짜리 가방 하나를 셋이 나눠 샀어도 800달러를 넘는 400달러가 과세 대상입니다. 만 19세 미만은 술·담배 면세가 없습니다.
+    </div>
+
+    <div class="p-head" style="margin-top:5mm">
+      <p class="p-eyebrow">02 · How it is taxed</p>
+      <h2 class="p-title" style="font-size:16pt">세금은 800달러를 뺀 나머지에만</h2>
+    </div>
+
+    <ul class="tl3">
+      <li><span class="n">1</span><span class="d"><b>과세가격 산정</b> — 신고한 취득가격을 미화로 환산해 <b>800달러를 공제</b>합니다. 입국장에서 인도받는 내국물품이 있으면 먼저 공제됩니다.</span></li>
+      <li><span class="n">2</span><span class="d"><b>남은 금액에 세율 적용</b> — 1,000달러어치면 <b>200달러에만</b> 관세·부가세가 붙습니다. 물건 전체에 세금이 붙는 구조가 아닙니다.</span></li>
+      <li><span class="n">3</span><span class="d"><b>술·담배·향수는 예외</b> — 한도를 넘은 병은 <b>그 병의 전체 취득가격</b>에 세금이 붙습니다. 면세 범위 안의 병은 따로 면세됩니다.</span></li>
+    </ul>
+
+    <p class="note endnote">근거: 관세청 「여행자 및 승무원 휴대품 통관에 관한 고시」(2026.4.1 시행, 관세청고시 제2026-16호) 제18조·제19조·제22조·제25조, 관세청 여행자 휴대품 안내. 세율은 품목별·환율에 따라 달라지며, 관세청 '여행자 휴대품 예상세액 조회'에서 미리 계산할 수 있습니다.</p>
+  </div>
+
+  <div class="foot">
+    <span class="l">무료 배포용 · wgsong.pro | 국내·해외 여행 · 숙소 · 실전 꿀팁 비교 · @wgsong.pro</span>
+    <span class="r">2 / 3</span>
+  </div>
+</section>
+
+<!-- ══════════ 3쪽 · 신고 혜택 + 체크리스트 ══════════ -->
+<section class="page">
+  <div class="pad">
+    <div class="doc-head">
+      <span class="wordmark">wgsong<em>.pro</em></span>
+      <span class="doc-tag">입국 세관 체크리스트</span>
+    </div>
+
+    <div class="p-head">
+      <p class="p-eyebrow">03 · Declare</p>
+      <h2 class="p-title">신고하면 30%,<br>안 하면 40~60%</h2>
+      <p class="p-lead">같은 물건이라도 신고했는지에 따라 최종 부담이 달라집니다. 세관에 먼저 말하는 쪽이 언제나 남습니다.</p>
+    </div>
+
+    <div class="rules" style="margin-top:4.5mm">
+      <div class="rule">
+        <span class="badge">1</span>
+        <div class="body">
+          <h3>자진신고 — 관세의 30% 경감</h3>
+          <p class="kicker">감면 한도는 20만 원까지 (관세법 제96조②)</p>
+          <ul>
+            <li>입국 전 <b>모바일·종이 신고서</b>로 미리 작성하면 고지·납부까지 한 번에 됩니다</li>
+            <li>영수증이 있으면 신고 가격을 인정받기 쉽습니다</li>
+            <li>신고할 물건이 없으면 신고서 없이 <b>'신고 없음' 통로</b>로 나오면 됩니다</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rule">
+        <span class="badge">2</span>
+        <div class="body">
+          <h3>미신고 — 가산세 40%</h3>
+          <p class="kicker">납부할 세액의 40%, 2년 내 2회 이상이면 60%</p>
+          <ul>
+            <li>물품 <b>몰수·통고처분</b>까지 갈 수 있습니다</li>
+            <li>허위 신고는 관세법에 따라 처벌 대상입니다</li>
+            <li>현금·카드로 현장 납부하게 됩니다</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="check-block">
+      <h4><span class="dot"></span>입국 전 체크리스트</h4>
+      <ul class="cl">
+        <li>해외 구매 <b>영수증 합계</b>를 미화로 환산해 세어 보기</li>
+        <li><b>면세점·입국장 면세점</b> 구매분도 합계에 넣기</li>
+        <li>가족이 함께 산 <b>물건 1개·1세트</b>는 한 사람 몫으로 계산</li>
+        <li>술 <b>2L·400달러</b>, 담배 <b>200개비</b>, 향수 <b>100ml</b> 넘는지 확인</li>
+        <li>예상 세액은 <b>관세청 예상세액 조회</b>로 미리 계산</li>
+        <li>800달러 초과면 <b>모바일 신고서</b> 미리 작성</li>
+        <li>영수증·결제 내역 <b>캡처</b>해 두기</li>
+        <li>신고 후 받은 <b>납부 영수증</b> 보관</li>
+      </ul>
+    </div>
+
+    <p class="note endnote">근거: 관세청 「여행자 및 승무원 휴대품 통관에 관한 고시」(2026.4.1 시행) 제6조·제18조~제22조, 관세청 여행자 휴대품 안내·예상세액 조회 서비스, 관세청 보도자료(자진신고 감면 한도 20만 원 상향, 2023). 금액·절차는 개정될 수 있으니 출국 전 관세청 안내(125)를 확인하세요. ※ 사진은 Pexels(무료 라이선스)입니다.</p>
+  </div>
+
+  <div class="foot">
+    <span class="l">무료 배포용 · wgsong.pro | 국내·해외 여행 · 숙소 · 실전 꿀팁 비교 · @wgsong.pro</span>
+    <span class="r">3 / 3</span>
+  </div>
+</section>
+
+</body>
+</html>
