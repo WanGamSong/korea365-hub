@@ -356,6 +356,97 @@
   .idx-note{margin:11px 2px 0;font-size:10px;color:#A79E8E;line-height:1.55}
   .idx-card[hidden],.num-hit[hidden],.idx-more[hidden],.idx-empty[hidden],.num-status[hidden],.num-clear[hidden]{display:none!important}
 
+  /* ── 01 / CHANNELS 연결 채널 허브 ── */
+  .chub{margin:22px 0 0}
+  .chub-head{display:flex;flex-direction:column;gap:3px;padding:0 3px}
+  .chub-kicker{display:inline-flex;align-items:center;width:max-content;padding:3px 9px;border-radius:999px;background:var(--ink);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em}
+  .chub-head h2{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-.045em;line-height:1.25}
+  .chub-sub{margin:2px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
+  .chub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 0}
+  .chub-card{
+    display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-width:0;min-height:142px;padding:13px 13px 12px;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);text-decoration:none;
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+  }
+  .chub-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:#E3D8C7}
+  .chub-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .chub-no{font-size:11px;font-weight:800;letter-spacing:.08em;color:#A79E8E;font-variant-numeric:tabular-nums}
+  .chub-arrow{font-size:15px;line-height:1;color:#A79E8E;transition:transform .16s ease,color .16s ease}
+  .chub-card:hover .chub-arrow{color:var(--accent);transform:translate(2px,-2px)}
+  .chub-info{display:block;min-width:0}
+  .chub-name{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.25}
+  .chub-handle{display:block;margin-top:2px;font-size:10px;font-weight:700;color:var(--accent-deep);letter-spacing:-.01em;line-height:1.45;overflow-wrap:break-word}
+  .chub-desc{display:block;margin:6px 0 0;font-size:11px;color:var(--muted);line-height:1.5}
+  .chub-more{display:flex;flex-wrap:wrap;align-items:center;gap:6px 7px;margin:10px 2px 0;font-size:10.5px;color:var(--muted)}
+  .chub-more b{font-weight:700;color:#A79E8E;letter-spacing:.02em}
+  .chub-more a{display:inline-flex;align-items:center;gap:3px;padding:5px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#6B6458;font-weight:700;text-decoration:none;transition:border-color .16s ease,color .16s ease}
+  .chub-more a:hover{border-color:#E0D3C0;color:var(--accent-deep)}
+
+  /* ── 번호 카드 배지 (가격·혜택·마감·무료 PDF) ── */
+  .idx-badges{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0 0}
+  .ibadge{display:inline-flex;align-items:center;padding:2px 7px;border-radius:6px;border:1px solid transparent;font-size:10px;font-weight:750;letter-spacing:-.01em;line-height:1.55;white-space:nowrap}
+  .ibadge.b-benefit{background:#FBEEE4;color:#B44A20;border-color:#F1D3BC}
+  .ibadge.b-deal{background:#FCEBEC;color:#B23A3A;border-color:#F4D2D2}
+  .ibadge.b-price{background:#1C1A17;color:#fff}
+  .ibadge.b-free{background:#E8F3EA;color:#2C6B40;border-color:#CBE3D1}
+  .ibadge.b-spec{background:#F6F1E9;color:#6B6458;border-color:#E9E0D2}
+  .ilink-arc{display:inline-flex;align-items:center;min-height:34px;margin-left:auto;padding:0 4px;font-size:11px;font-weight:700;color:#A79E8E;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+  .ilink-arc:hover{color:var(--accent-deep)}
+
+  /* ── 영상 아카이브 ── */
+  .arc{margin-top:38px}
+  .arc-head{display:flex;flex-direction:column;gap:3px;padding:0 3px}
+  .arc-kicker{display:inline-flex;align-items:center;width:max-content;padding:3px 9px;border-radius:999px;background:var(--ink);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em}
+  .arc-head h2{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-.045em;line-height:1.25}
+  .arc-head h2 em{font-style:normal;color:var(--accent);font-variant-numeric:tabular-nums}
+  .arc-sub{margin:2px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
+  .arc-list{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 0}
+  .arc-item{
+    display:flex;gap:11px;min-width:0;padding:12px;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow);
+    transition:border-color .3s ease, box-shadow .3s ease, background .3s ease;
+  }
+  .arc-no{
+    flex:0 0 auto;align-self:flex-start;min-width:56px;height:40px;padding:0 8px;
+    display:grid;place-items:center;border-radius:12px;
+    background:linear-gradient(150deg,#FFF3E7 0%,#FBE1CE 100%);
+    border:1px solid #F4D9C2;color:var(--accent-deep);
+    font-size:13.5px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap;
+  }
+  .arc-body{flex:1 1 auto;min-width:0}
+  .arc-top{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .arc-date{font-size:9.5px;color:#A79E8E;font-variant-numeric:tabular-nums}
+  .arc-title{margin:5px 0 0;font-size:14px;font-weight:750;letter-spacing:-.035em;line-height:1.35}
+  .arc-sum{margin:4px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}
+  .arc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:9px}
+  .abtn{
+    display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 11px;
+    border-radius:9px;border:1px solid #E4DACA;background:#fff;color:#5E584E;
+    font-size:11.5px;font-weight:700;letter-spacing:-.02em;text-decoration:none;line-height:1.2;
+    transition:background .16s ease,border-color .16s ease,transform .12s ease;
+  }
+  .abtn:hover{border-color:#D8C9B2;background:#FDFAF5}
+  .abtn:active{transform:scale(.98)}
+  .abtn.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 7px 14px -9px rgba(210,89,42,.8)}
+  .abtn.primary:hover{background:var(--accent-deep)}
+  .numjump{
+    display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 11px;
+    border-radius:9px;border:1px dashed #E2BF9F;background:#FFF8F1;color:var(--accent-deep);
+    font-family:inherit;font-size:11.5px;font-weight:750;letter-spacing:-.02em;cursor:pointer;line-height:1.2;
+    transition:background .16s ease,border-color .16s ease,transform .12s ease;
+  }
+  .numjump:hover{background:#FBEEE4;border-color:#D79F72}
+  .numjump:active{transform:scale(.98)}
+  .arc-item.is-flash{border-color:var(--accent);background:#FFFBF6;box-shadow:0 0 0 3px rgba(210,89,42,.16), var(--shadow-hover)}
+  .arc-more{
+    display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:46px;margin:12px 0 0;
+    border:1px solid #E4DACA;border-radius:13px;background:#fff;color:#6B6458;
+    font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:-.02em;cursor:pointer;box-shadow:var(--shadow);
+  }
+  .arc-more:hover{border-color:#D8C9B2}
+  .arc-note{margin:11px 2px 0;font-size:10px;color:#A79E8E;line-height:1.55}
+  .arc-item[hidden],.arc-more[hidden]{display:none!important}
+
   /* ── 데스크톱 ── */
   @media (min-width:620px){
     .pdfs{grid-template-columns:1fr 1fr}
@@ -364,6 +455,9 @@
     .thumb{width:96px}
     .hero{padding:44px 2px 10px}
     .section-head{margin-top:40px}
+    .chub-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .chub-card{min-height:172px;padding:16px 15px 14px}
+    .arc-list{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none!important; animation:none!important}
@@ -397,6 +491,55 @@
       <div><b>0원</b><span>결제 없음</span></div>
     </div>
   </header>
+
+  <!-- ══════════ 01 / CHANNELS 연결 채널 허브 ══════════ -->
+  <section id="channels" class="chub" aria-labelledby="channelsTitle">
+    <div class="chub-head">
+      <span class="chub-kicker">01 / CHANNELS</span>
+      <h2 id="channelsTitle">연결 채널 허브</h2>
+      <p class="chub-sub">영상에서는 핵심만, 비교표·신청 경로·체크리스트는 블로그 정리글로 이어집니다.</p>
+    </div>
+    <div class="chub-grid">
+      <a class="chub-card" href="https://www.youtube.com/channel/UCaN7si_XaojQ3foxz9w0oZA" target="_blank" rel="noopener noreferrer">
+        <div class="chub-top"><span class="chub-no">01</span><span class="chub-arrow" aria-hidden="true">↗</span></div>
+        <div class="chub-info">
+          <h3 class="chub-name">유튜브 쇼츠</h3>
+          <div class="chub-handle">wgsong pro · @타이틀리스트00</div>
+          <p class="chub-desc">세로형 쇼츠로 핵심만 빠르게 보여주는 메인 영상 채널</p>
+        </div>
+      </a>
+      <a class="chub-card" href="https://www.instagram.com/wgsong.pro/" target="_blank" rel="noopener noreferrer">
+        <div class="chub-top"><span class="chub-no">02</span><span class="chub-arrow" aria-hidden="true">↗</span></div>
+        <div class="chub-info">
+          <h3 class="chub-name">인스타그램</h3>
+          <div class="chub-handle">@wgsong.pro</div>
+          <p class="chub-desc">릴스 요약 클립과 저장해 두고 다시 보는 카드 노트</p>
+        </div>
+      </a>
+      <a class="chub-card" href="https://www.threads.com/@wgsong.pro" target="_blank" rel="noopener noreferrer">
+        <div class="chub-top"><span class="chub-no">03</span><span class="chub-arrow" aria-hidden="true">↗</span></div>
+        <div class="chub-info">
+          <h3 class="chub-name">쓰레드</h3>
+          <div class="chub-handle">@wgsong.pro</div>
+          <p class="chub-desc">마감·혜택 알림과 질문·답변, 상세 링크를 담은 텍스트 피드</p>
+        </div>
+      </a>
+      <a class="chub-card" href="https://it-concierge00.tistory.com" target="_blank" rel="noopener noreferrer">
+        <div class="chub-top"><span class="chub-no">04</span><span class="chub-arrow" aria-hidden="true">↗</span></div>
+        <div class="chub-info">
+          <h3 class="chub-name">블로그</h3>
+          <div class="chub-handle">it-concierge00.tistory.com</div>
+          <p class="chub-desc">영상에 다 못 담은 비교표·신청 경로·체크리스트 정리글</p>
+        </div>
+      </a>
+    </div>
+    <div class="chub-more">
+      <b>보조 채널</b>
+      <a href="https://www.tiktok.com/@koreafestiver" target="_blank" rel="noopener noreferrer">틱톡 @koreafestiver <span aria-hidden="true">↗</span></a>
+      <a href="https://blog.naver.com/patentsong" target="_blank" rel="noopener noreferrer">네이버 블로그 blog.naver.com/patentsong <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
 
   <!-- ══════════ 🔢 번호형 인덱스 [024]~[001] (최상단) ══════════ -->
   <section id="numbers" class="numbers" aria-labelledby="numbersTitle">
@@ -434,11 +577,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/19</span><span class="idx-new">NEW</span></div>
           <h3>12월 31일 지나면 못 받는 연말정산 3가지</h3>
+          <div class="idx-badges"><span class="ibadge b-benefit">혜택 12/31 마감</span><span class="ibadge b-free">무료 PDF</span></div>
           <p class="idx-desc">고향사랑기부 44% 구간 신설·신용카드 황금비율·월세·의료비 — 31일 마감.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/09-year-end-tax.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/BmUSCw9eOdY" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/DhILOnHgXtS/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-024" data-arc="024">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -448,11 +593,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/19</span></div>
           <h3>2027 일본 여행, 입국·세금 변경 3가지</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">출국세 3,000엔</span><span class="ibadge b-free">무료 PDF</span></div>
           <p class="idx-desc">입국카드 새 질문·면세 리펀드 방식·출국세 3,000엔 — 2027년 1월부터 달라집니다.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/08-japan-2027.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/J5gUNt01UT4" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/DhG9erhgclg/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-023" data-arc="023">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -462,11 +609,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-deal">특가</span><span class="idx-date">12/18</span></div>
           <h3>D-6 크리스마스 선물·홈파티 특가 3선</h3>
+          <div class="idx-badges"><span class="ibadge b-deal">특가 12/24 마감</span><span class="ibadge b-spec">구성 6종</span></div>
           <p class="idx-desc">미니 트리 29,800원·토마호크 49,900원·스노우볼 14,900원 — 12/22~23 도착.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="#xmas">특가 보기</a>
             <a class="ibtn" href="https://it-concierge00.tistory.com/15" target="_blank" rel="noopener noreferrer">정리글</a>
             <a class="ibtn" href="https://youtube.com/shorts/gFF-Z2lYFrA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-022" data-arc="022">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -476,11 +625,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/18</span></div>
           <h3>국가건강검진 12월 31일 마감</h3>
+          <div class="idx-badges"><span class="ibadge b-benefit">12/31 마감</span><span class="ibadge b-free">무료 PDF</span></div>
           <p class="idx-desc">짝수년도 출생자 대상 — 과태료·내년 1월 이월 신청까지 한 장에.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/07-health-checkup.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://it-concierge00.tistory.com/14" target="_blank" rel="noopener noreferrer">정리글</a>
             <a class="ibtn" href="https://youtube.com/shorts/7cptKlp6f0U" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-021" data-arc="021">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -490,10 +641,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/17</span></div>
           <h3>돌아올 때 800달러 넘으면 세관 신고</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">자진신고 30% 경감</span></div>
           <p class="idx-desc">면세점에서 산 것도 포함 — 술·담배·향수 한도와 자진신고 30% 경감.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/06-customs-declaration.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/OQ4I-JMs_wA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-020" data-arc="020">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -503,10 +656,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/17</span></div>
           <h3>택스프리 환급 날리는 3가지 실수</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">면세 환급 실수 3가지</span></div>
           <p class="idx-desc">캐리어 부치기 전 세관 확인 · 면세 봉투 개봉 금지 · 공항 현금 수수료 10%.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/05-taxfree-refund.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/yC9PZlFe1F4" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-019" data-arc="019">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -516,11 +671,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/16</span></div>
           <h3>아시아나 표는 KE 편명으로 바뀝니다</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">OZ→KE 편명 전환</span></div>
           <p class="idx-desc">12/17 통합 대한항공 출범 — 예약번호·마일리지 확인 3가지.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://it-concierge00.tistory.com/11" target="_blank" rel="noopener noreferrer">마일리지 정리글</a>
             <a class="ibtn" href="https://youtube.com/shorts/8H4TLR_7-d8" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/DhAb0IzgjNU/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-018" data-arc="018">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -530,11 +687,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/16</span></div>
           <h3>38년의 마지막 착륙 — 안녕, 아시아나</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">12/16 마지막 비행</span></div>
           <p class="idx-desc">2026년 12월 16일 밤, 인천에 내린 아시아나 마지막 비행.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://youtube.com/shorts/HtFSHS21hrU" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://it-concierge00.tistory.com/11" target="_blank" rel="noopener noreferrer">마일리지 정리글</a>
             <a class="ibtn" href="https://www.instagram.com/reel/Dg_eSjsgsu8/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-017" data-arc="017">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -544,11 +703,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/15</span></div>
           <h3>12월 31일 밤 납입은 내년분 — 연금저축·IRP 900만 원</h3>
+          <div class="idx-badges"><span class="ibadge b-benefit">혜택 12/31 마감</span><span class="ibadge b-spec">세액공제 900만 원</span></div>
           <p class="idx-desc">연금저축·IRP 합산 900만 원 세액공제 — 12/31 마감, IRP는 300만 원까지.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://it-concierge00.tistory.com/10" target="_blank" rel="noopener noreferrer">정리글</a>
             <a class="ibtn" href="https://youtube.com/shorts/zYoY8LVLkaM" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/Dg940W6g5hQ/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-016" data-arc="016">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -558,10 +719,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/15</span></div>
           <h3>해외 숙소 '무료 취소' 3가지 함정</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">예약 전 필수 확인</span></div>
           <p class="idx-desc">현지 시간 마감 · 환불 불가 특가 · 노쇼·부분 취소는 1박 요금 날립니다.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://youtube.com/shorts/aidXPh--gBc" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/Dg8pyRxggPS/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-015" data-arc="015">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -571,11 +734,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-ai">AI</span><span class="idx-date">12/15</span></div>
           <h3>모두의 AI 3사 비교 — 에이닷올·톡톡박사·이음큐브</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">무료 AI 3사 비교</span></div>
           <p class="idx-desc">SKT·카카오·KT 무료 AI, 전화·카톡·TV로 쓰는 법과 부모님 폰 세팅까지.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://it-concierge00.tistory.com/9" target="_blank" rel="noopener noreferrer">세팅 가이드</a>
             <a class="ibtn" href="https://it-concierge00.tistory.com/8" target="_blank" rel="noopener noreferrer">총정리</a>
             <a class="ibtn" href="https://youtube.com/shorts/WlvKNuoj5bA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-014" data-arc="014">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -585,11 +750,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-deal">특가</span><span class="idx-date">12/14</span></div>
           <h3>일본 7일, 로밍 29,000원 대신 12,900원</h3>
+          <div class="idx-badges"><span class="ibadge b-deal">특가 12,900원~</span><span class="ibadge b-spec">eSIM·유심</span></div>
           <p class="idx-desc">일본 eSIM 10GB·7일 12,900원 · 유심 KDDI 13,900원 (G마켓 제휴).</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://link.gmarket.co.kr/gate/curator/zxNHqWDe" target="_blank" rel="noopener noreferrer nofollow sponsored">eSIM 특가 <span class="ad">제휴</span></a>
             <a class="ibtn" href="https://link.gmarket.co.kr/gate/curator/yxNHqWDe" target="_blank" rel="noopener noreferrer nofollow sponsored">유심 특가 <span class="ad">제휴</span></a>
             <a class="ibtn" href="https://youtube.com/shorts/hWDyLGWMUPc" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-013" data-arc="013">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -599,10 +766,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/14</span></div>
           <h3>해외 결제에서 '원화' 누르면 3~8% 더</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">원화결제 DCC</span></div>
           <p class="idx-desc">원화결제(DCC) 함정과 카드사 차단법 — 금감원 소비자 유의사항 기준.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://youtube.com/shorts/hKACySWZY3s" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/reel/Dg6Dqn5Aw3m/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-012" data-arc="012">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -612,10 +781,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/13</span></div>
           <h3>12월 31일, 안 쓰면 사라지는 돈 3가지</h3>
+          <div class="idx-badges"><span class="ibadge b-benefit">12/31 소멸</span></div>
           <p class="idx-desc">항공 마일리지 10년·카드포인트 5년·통신사 포인트 — 소멸 전에 확인하세요.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://www.instagram.com/p/Dg4tAnPAveR/" target="_blank" rel="noopener noreferrer">릴스</a>
             <a class="ibtn" href="https://youtube.com/shorts/M_L04njw0_8" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-011" data-arc="011">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -625,10 +796,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/13</span></div>
           <h3>비행기 4시간 늦으면 운임 20% 배상</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">운임 20% 배상</span></div>
           <p class="idx-desc">지연·결항 때 받을 수 있는 것 — 소비자분쟁해결기준·항공교통이용자 보호기준.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://youtube.com/shorts/tiFKzsej2rw" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/Dg3fIlNA9az/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-010" data-arc="010">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -638,10 +811,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/12</span></div>
           <h3>캐리어에 이거 넣었으면 공항에서 버려야 합니다</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">출국 전 3분 체크</span></div>
           <p class="idx-desc">보조배터리 100Wh·액체류 100ml·기내 보관까지 — 출국 전 3분 체크.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/01-airport-checklist.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/HwRMobnBYgI" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-009" data-arc="009">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -651,10 +826,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/12</span></div>
           <h3>매진이어도 취소표 풀리는 타이밍 3가지</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">취소표 골든타임</span></div>
           <p class="idx-desc">결제기한 10분·주말 3시간 전·연말 반환 폭증 — KTX·숙소 취소표 잡는 법.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/04-cancel-ticket-timing.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/yzqgJGPjEU4" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-008" data-arc="008">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -664,11 +841,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/12</span></div>
           <h3>로맨틱 이탈리아 7박 9일 (1인 2,983,200원)</h3>
+          <div class="idx-badges"><span class="ibadge b-price">1인 2,983,200원</span><span class="ibadge b-spec">2월 출발</span></div>
           <p class="idx-desc">대한항공 직항·콜로세움 내부·베니스 본섬 — 2월 출발 일정과 포함 내역.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/03-italy-9days-guide.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://naver.me/GsBt63NC" target="_blank" rel="noopener noreferrer nofollow sponsored">이탈리아 특가 <span class="ad">제휴</span></a>
             <a class="ibtn" href="https://youtube.com/shorts/I93kZ_9kW7g" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-007" data-arc="007">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -678,10 +857,12 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
           <h3>세계 7대 도시 크리스마스</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">도시별 10초 현장음</span></div>
           <p class="idx-desc">뉴욕 5번가→서울 명동→파리→런던→로마→홍콩→도쿄, 도시별 10초 현장음.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://youtube.com/shorts/uPLekL03DtA" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/Dgz6MIrA74B/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-006" data-arc="006">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -691,11 +872,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
           <h3>기차로 가는 겨울 눈꽃여행 3곳</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">기차 눈꽃 3곳</span></div>
           <p class="idx-desc">봉화 백두대간 협곡열차·태백 눈꽃축제·KTX 덕유산 — 기차로 다녀오는 눈꽃 코스.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/02-winter-family-korea.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://it-concierge00.tistory.com/6" target="_blank" rel="noopener noreferrer">정리글</a>
             <a class="ibtn" href="https://youtube.com/shorts/1_yNOt4oeXk" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ilink-arc" href="#arc-005" data-arc="005">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -705,11 +888,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
           <h3>초등이랑 갈 스키장 3곳</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">리프트권 비교</span></div>
           <p class="idx-desc">오크밸리·하이원 — 초등 눈높이 리프트권·시즌권·눈놀이동산 비교.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/02-winter-family-korea.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://youtube.com/shorts/DB4b4gQzoSY" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="#deals" data-dealc="ski">스키 특가</a>
+            <a class="ilink-arc" href="#arc-004" data-arc="004">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -719,12 +904,14 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
           <h3>아이랑 겨울 국내 온천 3곳</h3>
+          <div class="idx-badges"><span class="ibadge b-free">무료 PDF</span><span class="ibadge b-spec">온천 3곳</span></div>
           <p class="idx-desc">포천 신북온천·충주 수안보·대구 스파밸리 — 가격과 운영 조건 비교.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="assets/pdfs/02-winter-family-korea.pdf" target="_blank" rel="noopener">PDF 보기</a>
             <a class="ibtn" href="https://it-concierge00.tistory.com/5" target="_blank" rel="noopener noreferrer">정리글</a>
             <a class="ibtn" href="https://youtube.com/shorts/fEyQhIfeemY" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="#deals" data-dealc="onsen">온천 특가</a>
+            <a class="ilink-arc" href="#arc-003" data-arc="003">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -734,11 +921,13 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
           <h3>북해도 비에이 4일 패키지 (1,349,000원)</h3>
+          <div class="idx-badges"><span class="ibadge b-price">1,349,000원</span><span class="ibadge b-spec">온천 특급 1박</span></div>
           <p class="idx-desc">온천 특급 1박·대게뷔페·진에어 — 겨울 북해도 대표 패키지.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://link.coupang.com/a/jnLr0BoFuS" target="_blank" rel="noopener noreferrer nofollow sponsored">북해도 특가 <span class="ad">제휴</span></a>
             <a class="ibtn" href="https://youtube.com/shorts/it0AHNnAMV4" target="_blank" rel="noopener noreferrer">쇼츠</a>
             <a class="ibtn" href="https://www.instagram.com/p/DgyfSm4gXhe/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-002" data-arc="002">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -748,9 +937,11 @@
         <div class="idx-body">
           <div class="idx-top"><span class="idx-cat c-ai">AI</span><span class="idx-date">12/11</span></div>
           <h3>AI 제품사진 — 카메라 없이 3분</h3>
+          <div class="idx-badges"><span class="ibadge b-spec">크몽 서비스 준비 중</span></div>
           <p class="idx-desc">스튜디오 없이 제품 컷 완성 — 크몽 서비스 준비 중.</p>
           <div class="idx-actions">
             <a class="ibtn primary" href="https://www.instagram.com/p/DgyYtXVgRFi/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ilink-arc" href="#arc-001" data-arc="001">아카이브 ↓</a>
           </div>
         </div>
       </li>
@@ -1313,6 +1504,307 @@
     </ul>
   </section>
 
+  <!-- ══════════ 🎬 영상 아카이브 — 공개 쇼츠·릴스 24편 (최신순) ══════════ -->
+  <section id="archive" class="arc" aria-labelledby="arcTitle">
+    <div class="arc-head">
+      <span class="arc-kicker">VIDEO ARCHIVE · 24</span>
+      <h2 id="arcTitle">영상 아카이브 <em>24편</em></h2>
+      <p class="arc-sub">공개된 wgsong.pro 쇼츠·릴스 24편을 최신순으로 모았습니다. 버튼을 누르면 유튜브 쇼츠(없는 편은 인스타그램)로 바로 이동하고, ‘링크 024번’ 배지를 누르면 위 번호 카드로 이어집니다.</p>
+    </div>
+    <ol class="arc-list" id="arcList">
+      <li class="arc-item" id="arc-024" data-arc-no="024">
+        <span class="arc-no">[024]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-money">경제</span><span class="arc-date">12/19</span><span class="idx-new">NEW</span></div>
+          <h3 class="arc-title">12월 31일 지나면 못 받는 연말정산 3가지 — 고향사랑기부·신용카드·월세/의료비</h3>
+          <p class="arc-sum">고향사랑기부 44% 신설·신용카드 황금비율·월세·의료비 — 모두 12월 31일 마감.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/BmUSCw9eOdY" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="024">링크 024번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-023" data-arc-no="023">
+        <span class="arc-no">[023]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/19</span></div>
+          <h3 class="arc-title">2027년 일본 여행, 모르면 공항에서 막히는 입국·세금 변경 3가지</h3>
+          <p class="arc-sum">입국카드 새 질문·면세 리펀드 방식·출국세 3,000엔 — 2027 일본 여행 전 챙길 3가지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/J5gUNt01UT4" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="023">링크 023번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-022" data-arc-no="022">
+        <span class="arc-no">[022]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-deal">특가</span><span class="arc-date">12/18</span></div>
+          <h3 class="arc-title">D-6 크리스마스 선물·홈파티 특가 3선 | 오늘 주문해야 25일 전에 받습니다</h3>
+          <p class="arc-sum">미니 트리 29,800원·토마호크 49,900원·스노우볼 14,900원 + 쿠팡 3종 — 12/22~23 도착.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/gFF-Z2lYFrA" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="022">링크 022번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-021" data-arc-no="021">
+        <span class="arc-no">[021]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/18</span></div>
+          <h3 class="arc-title">12월 31일 지나면 2년 뒤입니다 | 국가건강검진 마감 · 직장인 과태료·이월 신청</h3>
+          <p class="arc-sum">짝수년도 출생자 대상, 본인 부담 0원 — 직장인 과태료와 내년 1월 이월 신청까지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/7cptKlp6f0U" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="021">링크 021번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-020" data-arc-no="020">
+        <span class="arc-no">[020]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/17</span></div>
+          <h3 class="arc-title">돌아올 때 800달러 넘으면 세관 신고 | 면세점에서 산 것도 포함</h3>
+          <p class="arc-sum">1인 800달러·면세점 구매 포함 — 술·담배·향수 별도 한도, 자진신고 30% 경감.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/OQ4I-JMs_wA" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="020">링크 020번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-019" data-arc-no="019">
+        <span class="arc-no">[019]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/17</span></div>
+          <h3 class="arc-title">해외 쇼핑 택스프리(면세) 환급 날리는 3가지 실수 | 캐리어 부치기 전에 세관 확인</h3>
+          <p class="arc-sum">세관 확인 전 캐리어 위탁·밀봉 봉투 개봉·공항 현금 수수료 10% — 환급 날리는 3가지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/yC9PZlFe1F4" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="019">링크 019번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-018" data-arc-no="018">
+        <span class="arc-no">[018]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/16</span></div>
+          <h3 class="arc-title">내일부터 아시아나 표는 KE 편명으로 바뀝니다 | 예약번호·마일리지 확인 3가지</h3>
+          <p class="arc-sum">12/17 통합 대한항공 출범 — OZ→KE 편명, 예약번호·마일리지 확인 3가지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/8H4TLR_7-d8" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="018">링크 018번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-017" data-arc-no="017">
+        <span class="arc-no">[017]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/16</span></div>
+          <h3 class="arc-title">오늘 밤 10시 30분, 38년의 마지막 착륙 | 안녕, 아시아나</h3>
+          <p class="arc-sum">2026년 12월 16일 밤, 인천에 내린 아시아나 마지막 비행.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/HtFSHS21hrU" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="017">링크 017번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-016" data-arc-no="016">
+        <span class="arc-no">[016]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-money">경제</span><span class="arc-date">12/15</span></div>
+          <h3 class="arc-title">12월 31일 밤에 넣으면 내년 납입분 | 연금저축·IRP 900만원 세액공제 마감</h3>
+          <p class="arc-sum">연금저축·IRP 합산 900만 원 세액공제 — 12/31 마감, IRP는 300만 원까지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/zYoY8LVLkaM" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="016">링크 016번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-015" data-arc-no="015">
+        <span class="arc-no">[015]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/15</span></div>
+          <h3 class="arc-title">해외 숙소 '무료 취소' 믿었다가 1박 요금 날리는 3가지 함정 | 예약 전 필수 확인</h3>
+          <p class="arc-sum">현지 시간 마감·환불 불가 특가·노쇼 — 예약 전에 확인할 ‘무료 취소’ 3가지 함정.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/aidXPh--gBc" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="015">링크 015번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-014" data-arc-no="014">
+        <span class="arc-no">[014]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-ai">AI</span><span class="arc-date">12/15</span></div>
+          <h3 class="arc-title">모두의 AI 오늘 오전 10시 오픈 | SKT 에이닷올·카카오 톡톡박사·KT 이음큐브 비교</h3>
+          <p class="arc-sum">SKT 에이닷올·카카오 톡톡박사·KT 이음큐브 — 전화·카톡·TV로 쓰는 무료 AI 비교.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/WlvKNuoj5bA" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="014">링크 014번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-013" data-arc-no="013">
+        <span class="arc-no">[013]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-deal">특가</span><span class="arc-date">12/14</span></div>
+          <h3 class="arc-title">일본 7일, 로밍 29,000원 대신 12,900원 (유심·eSIM)</h3>
+          <p class="arc-sum">일본 eSIM 10GB·7일 12,900원 · 유심 KDDI 13,900원 (G마켓 제휴).</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/hWDyLGWMUPc" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="013">링크 013번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-012" data-arc-no="012">
+        <span class="arc-no">[012]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-money">경제</span><span class="arc-date">12/14</span></div>
+          <h3 class="arc-title">해외 결제에서 '원화' 누르면 3~8% 더 냅니다 (원화결제 DCC)</h3>
+          <p class="arc-sum">원화결제(DCC) 3~8% 손해 — 금감원 소비자 유의사항 기준, 카드사 차단법까지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/hKACySWZY3s" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="012">링크 012번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-011" data-arc-no="011">
+        <span class="arc-no">[011]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-money">경제</span><span class="arc-date">12/13</span></div>
+          <h3 class="arc-title">12월 31일, 안 쓰면 사라지는 돈 3가지</h3>
+          <p class="arc-sum">항공 마일리지 10년·카드포인트 5년·통신사 포인트 — 12/31 전에 챙길 3가지.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/M_L04njw0_8" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="011">링크 011번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-010" data-arc-no="010">
+        <span class="arc-no">[010]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/13</span></div>
+          <h3 class="arc-title">비행기 4시간 늦으면 운임 20% — 모르고 나오면 손해</h3>
+          <p class="arc-sum">4시간 이상 지연이면 운임 20% 배상 — 소비자분쟁해결기준·항공교통이용자 보호기준.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/tiFKzsej2rw" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="010">링크 010번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-009" data-arc-no="009">
+        <span class="arc-no">[009]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/12</span></div>
+          <h3 class="arc-title">연말 해외여행, 캐리어에 이거 넣었으면 공항에서 버려야 합니다</h3>
+          <p class="arc-sum">보조배터리 100Wh·액체류 100ml — 공항에서 버려지는 물건과 기내 보관 기준.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/HwRMobnBYgI" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="009">링크 009번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-008" data-arc-no="008">
+        <span class="arc-no">[008]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-info">정보꿀팁</span><span class="arc-date">12/12</span></div>
+          <h3 class="arc-title">연말 KTX·숙소, 매진이어도 취소표 풀리는 타이밍 3가지</h3>
+          <p class="arc-sum">결제기한 10분·주말 3시간 전·연말 반환 폭증 — KTX·숙소 취소표 잡는 법.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/yzqgJGPjEU4" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="008">링크 008번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-007" data-arc-no="007">
+        <span class="arc-no">[007]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-travel">여행</span><span class="arc-date">12/12</span></div>
+          <h3 class="arc-title">로맨틱 이탈리아 7박 9일 (1인 2,983,200원)</h3>
+          <p class="arc-sum">대한항공 직항·콜로세움 내부·베니스 본섬 — 2월 출발 7박 9일, 1인 2,983,200원.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/I93kZ_9kW7g" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="007">링크 007번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-006" data-arc-no="006">
+        <span class="arc-no">[006]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-travel">여행</span><span class="arc-date">12/11</span></div>
+          <h3 class="arc-title">7대 도시 크리스마스</h3>
+          <p class="arc-sum">뉴욕 5번가→서울 명동→파리→런던→로마→홍콩→도쿄, 도시별 10초 현장음.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/uPLekL03DtA" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="006">링크 006번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-005" data-arc-no="005">
+        <span class="arc-no">[005]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-travel">여행</span><span class="arc-date">12/11</span></div>
+          <h3 class="arc-title">기차로 가는 겨울 눈꽃여행 3곳 (봉화·태백·덕유산)</h3>
+          <p class="arc-sum">봉화 백두대간 협곡열차·태백 눈꽃축제·KTX 덕유산 — 기차로 다녀오는 눈꽃여행 3곳.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/1_yNOt4oeXk" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="005">링크 005번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-004" data-arc-no="004">
+        <span class="arc-no">[004]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-travel">여행</span><span class="arc-date">12/11</span></div>
+          <h3 class="arc-title">초등이랑 갈 스키장 3곳 (오크밸리·하이원)</h3>
+          <p class="arc-sum">오크밸리·하이원 — 초등 눈높이 리프트권·시즌권·눈놀이동산 비교.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/DB4b4gQzoSY" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="004">링크 004번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-003" data-arc-no="003">
+        <span class="arc-no">[003]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-travel">여행</span><span class="arc-date">12/11</span></div>
+          <h3 class="arc-title">아이랑 겨울 국내 온천 3곳 (포천 신북온천·수안보·스파밸리)</h3>
+          <p class="arc-sum">포천 신북온천·충주 수안보·대구 스파밸리 — 가격과 운영 조건 비교.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/fEyQhIfeemY" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="003">링크 003번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-002" data-arc-no="002">
+        <span class="arc-no">[002]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-travel">여행</span><span class="arc-date">12/11</span></div>
+          <h3 class="arc-title">북해도 비에이 4일 패키지 (1,349,000원)</h3>
+          <p class="arc-sum">온천 특급 1박·대게뷔페·진에어 — 겨울 북해도 비에이 4일, 1,349,000원.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://youtube.com/shorts/it0AHNnAMV4" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="002">링크 002번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+      <li class="arc-item" id="arc-001" data-arc-no="001">
+        <span class="arc-no">[001]</span>
+        <div class="arc-body">
+          <div class="arc-top"><span class="idx-cat c-ai">AI</span><span class="arc-date">12/11</span></div>
+          <h3 class="arc-title">AI 제품사진 — 카메라 없이 3분</h3>
+          <p class="arc-sum">스튜디오 없이 제품 컷 완성 — AI 제품사진, 크몽 서비스 준비 중.</p>
+          <div class="arc-actions">
+            <a class="abtn primary" href="https://www.instagram.com/p/DgyYtXVgRFi/" target="_blank" rel="noopener noreferrer">인스타그램 릴스 <span aria-hidden="true">↗</span></a>
+            <button class="numjump" type="button" data-jump="001">링크 001번 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </li>
+    </ol>
+    <button class="arc-more" id="arcMore" type="button" aria-controls="arcList" aria-expanded="false">전체 보기 · 나머지 14편 더 보기 <span aria-hidden="true">▾</span></button>
+    <p class="arc-note">※ 순번은 위 번호 카드 [001]~[024]와 같습니다. ‘링크 024번’을 누르면 그 카드로 이동·강조됩니다.</p>
+  </section>
+
   <footer>
     <p class="follow">채널에서 더 많은 여행 꿀팁을 만나보세요</p>
     <ul class="channels">
@@ -1550,6 +2042,52 @@
     window.addEventListener('hashchange', function () {
       var n = readUrlNumber();
       if (n) jumpToNumber(n);
+    });
+
+
+    /* ③ 영상 아카이브 — 전체 보기 펼침 + 번호 배지 ↔ 번호 카드 상호 이동 */
+    var arcList = document.getElementById('arcList');
+    var arcMore = document.getElementById('arcMore');
+    var arcItems = arcList ? Array.prototype.slice.call(arcList.querySelectorAll('.arc-item')) : [];
+    var ARC_INITIAL = 10;
+    var arcExpanded = false;
+    function applyArc() {
+      arcItems.forEach(function (it, i) { it.hidden = !(arcExpanded || i < ARC_INITIAL); });
+      if (arcMore) {
+        arcMore.hidden = arcItems.length <= ARC_INITIAL;
+        arcMore.setAttribute('aria-expanded', arcExpanded ? 'true' : 'false');
+        arcMore.innerHTML = arcExpanded
+          ? '접기 <span aria-hidden="true">▴</span>'
+          : '전체 보기 · 나머지 ' + Math.max(0, arcItems.length - ARC_INITIAL) + '편 더 보기 <span aria-hidden="true">▾</span>';
+      }
+    }
+    if (arcMore) arcMore.addEventListener('click', function () { arcExpanded = !arcExpanded; applyArc(); });
+    if (arcItems.length) applyArc();
+
+    function revealArchive(n) {
+      if (!arcList) return;
+      if (!arcExpanded) { arcExpanded = true; applyArc(); }
+      var target = document.getElementById('arc-' + pad(n));
+      if (!target) return;
+      setTimeout(function () {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.classList.add('is-flash');
+        setTimeout(function () { target.classList.remove('is-flash'); }, 1800);
+      }, 60);
+    }
+
+    document.querySelectorAll('[data-jump]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var n = String(parseInt(btn.getAttribute('data-jump'), 10));
+        if (/^\d+$/.test(n)) jumpToNumber(n);
+      });
+    });
+    document.querySelectorAll('[data-arc]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var n = String(parseInt(a.getAttribute('data-arc'), 10));
+        if (/^\d+$/.test(n)) revealArchive(n);
+      });
     });
 
     var initNo = readUrlNumber();
