@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>wgsong.pro | 무료 여행·실전 PDF 8종 · 크리스마스 특가 3선</title>
-<meta name="description" content="wgsong.pro 무료 PDF 8종(출국 체크리스트·겨울 아이랑·이탈리아 9일·취소표 타이밍·면세 환급·입국 세관·국가건강검진·2027 일본 입국·세금)과 여행·겨울 특가 링크를 한 곳에서.">
+<title>wgsong.pro | 번호로 찾는 정보 꿀팁 [001]~[023] · 무료 PDF 8종</title>
+<meta name="description" content="프로필 번호 [023]~[001]로 바로 찾는 정보 꿀팁 인덱스 — 2027 일본 입국·세금, 국가건강검진, 연금저축·IRP, KTX 취소표, 무료 PDF 8종과 여행·겨울 특가를 한 곳에서.">
 <meta name="theme-color" content="#FBF8F3">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="wgsong.pro">
-<meta property="og:title" content="wgsong.pro | 무료 여행·실전 PDF 8종 · 여행·겨울 특가">
-<meta property="og:description" content="출국 체크리스트부터 이탈리아 9일 동선, 면세 환급·입국 세관·국가건강검진·2027 일본 입국·세금까지 — 무료 PDF 8종과 여행 특가 링크.">
+<meta property="og:title" content="wgsong.pro | 번호로 찾는 정보 꿀팁 [001]~[023] · 무료 PDF 8종">
+<meta property="og:description" content="번호 검색창에 [023]처럼 입력하면 정리본·무료 PDF·특가로 바로 이동 — 무료 PDF 8종과 여행 특가 링크.">
 <meta property="og:url" content="https://wangamsong.github.io/korea365-hub/">
 <meta property="og:image" content="https://wangamsong.github.io/korea365-hub/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -186,8 +186,9 @@
 
   /* ── 특가 카드 ── */
   .deals{display:grid;grid-template-columns:1fr;gap:10px;margin-top:4px}
+  .deal{min-width:0}
   .deal a{
-    display:flex;align-items:center;gap:12px;
+    display:flex;align-items:center;gap:12px;min-width:0;
     padding:11px 12px;background:#fff;border:1px solid var(--line);
     border-radius:15px;box-shadow:var(--shadow);text-decoration:none;
     transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
@@ -258,6 +259,103 @@
   }
   .copyright{margin:8px 0 0;text-align:center;font-size:9.5px;color:#BBB3A5;letter-spacing:.02em}
 
+  /* ── 번호형 인덱스 [001]~[023] ── */
+  .numbers{margin:22px 0 0}
+  .num-head{display:flex;flex-direction:column;gap:3px;padding:0 3px}
+  .num-kicker{display:inline-flex;align-items:center;width:max-content;padding:3px 9px;border-radius:999px;background:var(--ink);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em}
+  .num-head h2{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-0.045em;line-height:1.25}
+  .num-head h2 em{font-style:normal;color:var(--accent);font-variant-numeric:tabular-nums}
+  .num-lead{margin:2px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
+  .num-lead b{color:var(--accent-deep);font-weight:700}
+
+  .num-search{position:relative;display:flex;align-items:center;margin:12px 0 0}
+  .num-search .ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#A79E8E;pointer-events:none}
+  .num-search input{
+    width:100%;height:50px;padding:0 46px 0 42px;
+    border:1.5px solid #E4D9C8;border-radius:15px;background:#fff;
+    font-family:inherit;font-size:15px;font-weight:600;letter-spacing:-0.02em;color:var(--ink);
+    box-shadow:var(--shadow);outline:none;-webkit-appearance:none;appearance:none;
+    transition:border-color .16s ease, box-shadow .16s ease;
+  }
+  .num-search input::placeholder{color:#A79E8E;font-weight:500;font-size:13px}
+  .num-search input:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(210,89,42,.13)}
+  .num-clear{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:34px;height:34px;border:0;border-radius:50%;background:#F4EDE2;color:#7D766A;
+    font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;line-height:1;
+  }
+  .num-clear:hover{background:#EDE2D2}
+
+  .nchips{display:flex;gap:7px;overflow-x:auto;padding:10px 1px 4px;margin:0 -2px;scrollbar-width:none}
+  .nchips::-webkit-scrollbar{display:none}
+  .nchips .chip{display:inline-flex;align-items:center;gap:4px}
+  .nchips .chip i{font-style:normal;font-size:9.5px;font-weight:700;opacity:.55;font-variant-numeric:tabular-nums}
+  .nchips .chip.is-on i{opacity:.8}
+
+  .num-hit{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    margin:10px 0 0;padding:10px 12px;border-radius:13px;
+    background:var(--accent-soft);border:1px solid #F1D3BC;color:var(--accent-deep);
+    font-size:12px;font-weight:700;letter-spacing:-0.02em;line-height:1.45;
+  }
+  .num-hit button{
+    flex:0 0 auto;padding:6px 10px;border-radius:9px;border:1px solid #E9C3A6;background:#fff;
+    font-family:inherit;font-size:11px;font-weight:700;color:var(--accent-deep);cursor:pointer;
+  }
+  .num-status{margin:10px 2px 0;font-size:11px;color:var(--muted);letter-spacing:-0.01em}
+
+  .idx-list{display:flex;flex-direction:column;gap:10px;margin:10px 0 0}
+  .idx-card{
+    display:flex;gap:11px;padding:12px;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow);
+    transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+  }
+  .idx-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:#E3D8C7}
+  .idx-card.is-hit{border-color:var(--accent);background:#FFFBF6;box-shadow:0 0 0 3px rgba(210,89,42,.16), var(--shadow-hover)}
+  .idx-no{
+    flex:0 0 auto;align-self:flex-start;min-width:56px;height:40px;padding:0 8px;
+    display:grid;place-items:center;border-radius:12px;
+    background:linear-gradient(150deg,#FFF3E7 0%,#FBE1CE 100%);
+    border:1px solid #F4D9C2;color:var(--accent-deep);
+    font-size:13.5px;font-weight:800;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap;
+  }
+  .idx-body{flex:1 1 auto;min-width:0}
+  .idx-top{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .idx-cat{padding:2px 7px;border-radius:6px;font-size:9.5px;font-weight:750;letter-spacing:-0.01em;line-height:1.5}
+  .idx-cat.c-info{background:var(--accent-soft);color:var(--accent-deep)}
+  .idx-cat.c-money{background:#E8F3EA;color:#2C6B40}
+  .idx-cat.c-travel{background:#E9F0FA;color:#2B5A93}
+  .idx-cat.c-deal{background:#FCEBEC;color:#B23A3A}
+  .idx-cat.c-ai{background:#F0EBFB;color:#5A3EA0}
+  .idx-date{font-size:9.5px;color:#A79E8E;font-variant-numeric:tabular-nums}
+  .idx-new{padding:1px 5px;border-radius:5px;background:var(--accent);color:#fff;font-size:8.5px;font-weight:800;letter-spacing:.04em}
+  .idx-card h3{margin:5px 0 0;font-size:14.5px;font-weight:750;letter-spacing:-0.035em;line-height:1.32}
+  .idx-desc{margin:4px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}
+  .idx-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .ibtn{
+    display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 11px;
+    border-radius:9px;border:1px solid #E4DACA;background:#fff;color:#5E584E;
+    font-size:11.5px;font-weight:700;letter-spacing:-0.02em;text-decoration:none;line-height:1.2;
+    transition:background .16s ease,border-color .16s ease,transform .12s ease;
+  }
+  .ibtn:hover{border-color:#D8C9B2;background:#FDFAF5}
+  .ibtn:active{transform:scale(.98)}
+  .ibtn.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 7px 14px -9px rgba(210,89,42,.8)}
+  .ibtn.primary:hover{background:var(--accent-deep)}
+  .ibtn .ad{padding:0 4px;border:1px solid #E9E2D5;border-radius:4px;color:#A79E8E;font-size:8px;font-weight:700;letter-spacing:.02em;line-height:1.5}
+  .ibtn.primary .ad{border-color:rgba(255,255,255,.5);color:rgba(255,255,255,.85)}
+
+  .idx-more{
+    display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:46px;margin:12px 0 0;
+    border:1px solid #E4DACA;border-radius:13px;background:#fff;color:#6B6458;
+    font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:-0.02em;cursor:pointer;box-shadow:var(--shadow);
+  }
+  .idx-more:hover{border-color:#D8C9B2}
+  .idx-empty{margin:14px 0 0;padding:18px 14px;border:1px dashed #E0D3C0;border-radius:14px;text-align:center;font-size:12px;color:var(--muted);line-height:1.6}
+  .idx-empty b{color:var(--ink)}
+  .idx-note{margin:11px 2px 0;font-size:10px;color:#A79E8E;line-height:1.55}
+  .idx-card[hidden],.num-hit[hidden],.idx-more[hidden],.idx-empty[hidden],.num-status[hidden],.num-clear[hidden]{display:none!important}
+
   /* ── 데스크톱 ── */
   @media (min-width:620px){
     .pdfs{grid-template-columns:1fr 1fr}
@@ -300,7 +398,358 @@
     </div>
   </header>
 
-  <!-- ══════════ 🎄 D-6 크리스마스 선물·홈파티 특가 3선 (최상단) ══════════ -->
+  <!-- ══════════ 🔢 번호형 인덱스 [023]~[001] (최상단) ══════════ -->
+  <section id="numbers" class="numbers" aria-labelledby="numbersTitle">
+    <div class="num-head">
+      <span class="num-kicker">NUMBER INDEX · [001]~[023]</span>
+      <h2 id="numbersTitle">번호로 1초 만에 찾기 <em>[023]~[001]</em></h2>
+      <p class="num-lead">릴스·쇼츠에서 말한 <b>프로필 번호</b>를 넣으면 정리본·무료 PDF·특가로 바로 이동합니다.</p>
+    </div>
+
+    <div class="num-search">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="numInput" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="번호(예: 023) 또는 키워드 · 일본, 건강검진, 크리스마스" aria-label="번호 또는 키워드 검색">
+      <button id="numClear" class="num-clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+
+    <div class="filters nchips" id="idxChips" role="tablist" aria-label="번호 인덱스 카테고리">
+      <button class="chip is-on" data-ncat="전체" type="button">전체 <i>23</i></button>
+      <button class="chip" data-ncat="정보꿀팁" type="button">정보꿀팁 <i>10</i></button>
+      <button class="chip" data-ncat="경제" type="button">경제 <i>3</i></button>
+      <button class="chip" data-ncat="여행" type="button">여행 <i>6</i></button>
+      <button class="chip" data-ncat="특가" type="button">특가 <i>2</i></button>
+      <button class="chip" data-ncat="AI" type="button">AI <i>2</i></button>
+    </div>
+
+    <div class="num-hit" id="numHit" hidden>
+      <span id="numHitText">번호 카드를 찾았어요</span>
+      <button id="numHitClear" type="button">전체 목록 보기</button>
+    </div>
+    <p class="num-status" id="numStatus" aria-live="polite" hidden></p>
+
+    <ol class="idx-list" id="idxList">
+
+      <li class="idx-card" data-no="023" data-cat="정보꿀팁" data-keywords="일본 2027 입국카드 세금 출국세 면세 리펀드 오키나와 도쿄 숙박세 여행 공항">
+        <span class="idx-no">[023]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/19</span><span class="idx-new">NEW</span></div>
+          <h3>2027 일본 여행, 입국·세금 변경 3가지</h3>
+          <p class="idx-desc">입국카드 새 질문·면세 리펀드 방식·출국세 3,000엔 — 2027년 1월부터 달라집니다.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/08-japan-2027.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://youtube.com/shorts/J5gUNt01UT4" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/DhG9erhgclg/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="022" data-cat="특가" data-keywords="크리스마스 선물 홈파티 트리 스테이크 토마호크 스노우볼 무드등 보조배터리 쿠팡 네이버 특가">
+        <span class="idx-no">[022]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-deal">특가</span><span class="idx-date">12/18</span></div>
+          <h3>D-6 크리스마스 선물·홈파티 특가 3선</h3>
+          <p class="idx-desc">미니 트리 29,800원·토마호크 49,900원·스노우볼 14,900원 — 12/22~23 도착.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="#xmas">특가 보기</a>
+            <a class="ibtn" href="https://it-concierge00.tistory.com/15" target="_blank" rel="noopener noreferrer">정리글</a>
+            <a class="ibtn" href="https://youtube.com/shorts/gFF-Z2lYFrA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="021" data-cat="정보꿀팁" data-keywords="건강검진 국가건강검진 마감 과태료 짝수년생 짝수년도 이월 신청 연말 12월 31일">
+        <span class="idx-no">[021]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/18</span></div>
+          <h3>국가건강검진 12월 31일 마감</h3>
+          <p class="idx-desc">짝수년도 출생자 대상 — 과태료·내년 1월 이월 신청까지 한 장에.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/07-health-checkup.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://it-concierge00.tistory.com/14" target="_blank" rel="noopener noreferrer">정리글</a>
+            <a class="ibtn" href="https://youtube.com/shorts/7cptKlp6f0U" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="020" data-cat="정보꿀팁" data-keywords="세관 신고 입국 800달러 면세점 주류 술 담배 향수 가산세 자진신고 해외여행">
+        <span class="idx-no">[020]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/17</span></div>
+          <h3>돌아올 때 800달러 넘으면 세관 신고</h3>
+          <p class="idx-desc">면세점에서 산 것도 포함 — 술·담배·향수 한도와 자진신고 30% 경감.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/06-customs-declaration.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://youtube.com/shorts/OQ4I-JMs_wA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="019" data-cat="정보꿀팁" data-keywords="택스프리 면세 환급 세관 캐리어 유럽 일본 프랑스 스페인 독일 공항 쇼핑">
+        <span class="idx-no">[019]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/17</span></div>
+          <h3>택스프리 환급 날리는 3가지 실수</h3>
+          <p class="idx-desc">캐리어 부치기 전 세관 확인 · 면세 봉투 개봉 금지 · 공항 현금 수수료 10%.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/05-taxfree-refund.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://youtube.com/shorts/yC9PZlFe1F4" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="018" data-cat="정보꿀팁" data-keywords="아시아나 대한항공 통합 KE 편명 예약번호 마일리지 전환 항공권">
+        <span class="idx-no">[018]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/16</span></div>
+          <h3>아시아나 표는 KE 편명으로 바뀝니다</h3>
+          <p class="idx-desc">12/17 통합 대한항공 출범 — 예약번호·마일리지 확인 3가지.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://it-concierge00.tistory.com/11" target="_blank" rel="noopener noreferrer">마일리지 정리글</a>
+            <a class="ibtn" href="https://youtube.com/shorts/8H4TLR_7-d8" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/DhAb0IzgjNU/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="017" data-cat="정보꿀팁" data-keywords="아시아나 마지막 비행 착륙 OZ1073 나리타 38년 대한항공 통합">
+        <span class="idx-no">[017]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/16</span></div>
+          <h3>38년의 마지막 착륙 — 안녕, 아시아나</h3>
+          <p class="idx-desc">2026년 12월 16일 밤, 인천에 내린 아시아나 마지막 비행.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://youtube.com/shorts/HtFSHS21hrU" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://it-concierge00.tistory.com/11" target="_blank" rel="noopener noreferrer">마일리지 정리글</a>
+            <a class="ibtn" href="https://www.instagram.com/reel/Dg_eSjsgsu8/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="016" data-cat="경제" data-keywords="연금저축 IRP 900만원 세액공제 연말정산 소득공제 12월 31일 노후">
+        <span class="idx-no">[016]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/15</span></div>
+          <h3>12월 31일 밤 납입은 내년분 — 연금저축·IRP 900만 원</h3>
+          <p class="idx-desc">연금저축·IRP 합산 900만 원 세액공제 — 12/31 마감, IRP는 300만 원까지.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://it-concierge00.tistory.com/10" target="_blank" rel="noopener noreferrer">정리글</a>
+            <a class="ibtn" href="https://youtube.com/shorts/zYoY8LVLkaM" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/Dg940W6g5hQ/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="015" data-cat="정보꿀팁" data-keywords="숙소 호텔 무료취소 예약 취소 부킹닷컴 아고다 여기어때 환불 노쇼 해외여행">
+        <span class="idx-no">[015]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/15</span></div>
+          <h3>해외 숙소 '무료 취소' 3가지 함정</h3>
+          <p class="idx-desc">현지 시간 마감 · 환불 불가 특가 · 노쇼·부분 취소는 1박 요금 날립니다.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://youtube.com/shorts/aidXPh--gBc" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/Dg8pyRxggPS/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="014" data-cat="AI" data-keywords="모두의 AI 에이닷올 톡톡박사 이음큐브 SKT 카카오 KT 1532-1000 무료 AI 부모님">
+        <span class="idx-no">[014]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-ai">AI</span><span class="idx-date">12/15</span></div>
+          <h3>모두의 AI 3사 비교 — 에이닷올·톡톡박사·이음큐브</h3>
+          <p class="idx-desc">SKT·카카오·KT 무료 AI, 전화·카톡·TV로 쓰는 법과 부모님 폰 세팅까지.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://it-concierge00.tistory.com/9" target="_blank" rel="noopener noreferrer">세팅 가이드</a>
+            <a class="ibtn" href="https://it-concierge00.tistory.com/8" target="_blank" rel="noopener noreferrer">총정리</a>
+            <a class="ibtn" href="https://youtube.com/shorts/WlvKNuoj5bA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="013" data-cat="특가" data-keywords="일본 유심 eSIM 로밍 데이터 12900 13900 G마켓 해외여행">
+        <span class="idx-no">[013]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-deal">특가</span><span class="idx-date">12/14</span></div>
+          <h3>일본 7일, 로밍 29,000원 대신 12,900원</h3>
+          <p class="idx-desc">일본 eSIM 10GB·7일 12,900원 · 유심 KDDI 13,900원 (G마켓 제휴).</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://link.gmarket.co.kr/gate/curator/zxNHqWDe" target="_blank" rel="noopener noreferrer nofollow sponsored">eSIM 특가 <span class="ad">제휴</span></a>
+            <a class="ibtn" href="https://link.gmarket.co.kr/gate/curator/yxNHqWDe" target="_blank" rel="noopener noreferrer nofollow sponsored">유심 특가 <span class="ad">제휴</span></a>
+            <a class="ibtn" href="https://youtube.com/shorts/hWDyLGWMUPc" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="012" data-cat="경제" data-keywords="DCC 원화결제 해외결제 카드 수수료 환율 달러 유로 유학 여행">
+        <span class="idx-no">[012]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/14</span></div>
+          <h3>해외 결제에서 '원화' 누르면 3~8% 더</h3>
+          <p class="idx-desc">원화결제(DCC) 함정과 카드사 차단법 — 금감원 소비자 유의사항 기준.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://youtube.com/shorts/hKACySWZY3s" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/reel/Dg6Dqn5Aw3m/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="011" data-cat="경제" data-keywords="마일리지 카드포인트 소멸 연말 12월 31일 통신사 포인트 대한항공">
+        <span class="idx-no">[011]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-money">경제</span><span class="idx-date">12/13</span></div>
+          <h3>12월 31일, 안 쓰면 사라지는 돈 3가지</h3>
+          <p class="idx-desc">항공 마일리지 10년·카드포인트 5년·통신사 포인트 — 소멸 전에 확인하세요.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://www.instagram.com/p/Dg4tAnPAveR/" target="_blank" rel="noopener noreferrer">릴스</a>
+            <a class="ibtn" href="https://youtube.com/shorts/M_L04njw0_8" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="010" data-cat="정보꿀팁" data-keywords="비행기 지연 결항 배상 운임 20% 항공사 소비자분쟁해결기준 환급">
+        <span class="idx-no">[010]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/13</span></div>
+          <h3>비행기 4시간 늦으면 운임 20% 배상</h3>
+          <p class="idx-desc">지연·결항 때 받을 수 있는 것 — 소비자분쟁해결기준·항공교통이용자 보호기준.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://youtube.com/shorts/tiFKzsej2rw" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/Dg3fIlNA9az/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="009" data-cat="정보꿀팁" data-keywords="출국 캐리어 보조배터리 액체류 기내 반입 공항 검색대 수하물 짐싸기">
+        <span class="idx-no">[009]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/12</span></div>
+          <h3>캐리어에 이거 넣었으면 공항에서 버려야 합니다</h3>
+          <p class="idx-desc">보조배터리 100Wh·액체류 100ml·기내 보관까지 — 출국 전 3분 체크.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/01-airport-checklist.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://youtube.com/shorts/HwRMobnBYgI" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="008" data-cat="정보꿀팁" data-keywords="KTX 취소표 기차 숙소 예약 매진 코레일 연말 위약금 취소">
+        <span class="idx-no">[008]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-info">정보꿀팁</span><span class="idx-date">12/12</span></div>
+          <h3>매진이어도 취소표 풀리는 타이밍 3가지</h3>
+          <p class="idx-desc">결제기한 10분·주말 3시간 전·연말 반환 폭증 — KTX·숙소 취소표 잡는 법.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/04-cancel-ticket-timing.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://youtube.com/shorts/yzqgJGPjEU4" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="007" data-cat="여행" data-keywords="이탈리아 로마 베니스 피렌체 7박 9일 패키지 노랑풍선 대한항공 신혼">
+        <span class="idx-no">[007]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/12</span></div>
+          <h3>로맨틱 이탈리아 7박 9일 (1인 2,983,200원)</h3>
+          <p class="idx-desc">대한항공 직항·콜로세움 내부·베니스 본섬 — 2월 출발 일정과 포함 내역.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/03-italy-9days-guide.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://naver.me/GsBt63NC" target="_blank" rel="noopener noreferrer nofollow sponsored">이탈리아 특가 <span class="ad">제휴</span></a>
+            <a class="ibtn" href="https://youtube.com/shorts/I93kZ_9kW7g" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="006" data-cat="여행" data-keywords="크리스마스 7대 도시 뉴욕 서울 파리 런던 로마 홍콩 도쿄 겨울 여행 프롬프트">
+        <span class="idx-no">[006]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
+          <h3>세계 7대 도시 크리스마스</h3>
+          <p class="idx-desc">뉴욕 5번가→서울 명동→파리→런던→로마→홍콩→도쿄, 도시별 10초 현장음.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://youtube.com/shorts/uPLekL03DtA" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/Dgz6MIrA74B/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="005" data-cat="여행" data-keywords="눈꽃 기차 여행 봉화 태백 덕유산 눈꽃열차 눈축제 겨울">
+        <span class="idx-no">[005]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
+          <h3>기차로 가는 겨울 눈꽃여행 3곳</h3>
+          <p class="idx-desc">봉화 백두대간 협곡열차·태백 눈꽃축제·KTX 덕유산 — 기차로 다녀오는 눈꽃 코스.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/02-winter-family-korea.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://it-concierge00.tistory.com/6" target="_blank" rel="noopener noreferrer">정리글</a>
+            <a class="ibtn" href="https://youtube.com/shorts/1_yNOt4oeXk" target="_blank" rel="noopener noreferrer">쇼츠</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="004" data-cat="여행" data-keywords="스키 스키장 오크밸리 하이원 리프트권 눈놀이동산 초등 겨울">
+        <span class="idx-no">[004]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
+          <h3>초등이랑 갈 스키장 3곳</h3>
+          <p class="idx-desc">오크밸리·하이원 — 초등 눈높이 리프트권·시즌권·눈놀이동산 비교.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/02-winter-family-korea.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://youtube.com/shorts/DB4b4gQzoSY" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="#deals" data-dealc="ski">스키 특가</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="003" data-cat="여행" data-keywords="온천 아이 겨울 국내여행 신북온천 수안보 스파밸리 찜질방">
+        <span class="idx-no">[003]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
+          <h3>아이랑 겨울 국내 온천 3곳</h3>
+          <p class="idx-desc">포천 신북온천·충주 수안보·대구 스파밸리 — 가격과 운영 조건 비교.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="assets/pdfs/02-winter-family-korea.pdf" target="_blank" rel="noopener">PDF 보기</a>
+            <a class="ibtn" href="https://it-concierge00.tistory.com/5" target="_blank" rel="noopener noreferrer">정리글</a>
+            <a class="ibtn" href="https://youtube.com/shorts/fEyQhIfeemY" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="#deals" data-dealc="onsen">온천 특가</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="002" data-cat="여행" data-keywords="북해도 홋카이도 삿포로 비에이 패키지 온천 대게 겨울 여행">
+        <span class="idx-no">[002]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-travel">여행</span><span class="idx-date">12/11</span></div>
+          <h3>북해도 비에이 4일 패키지 (1,349,000원)</h3>
+          <p class="idx-desc">온천 특급 1박·대게뷔페·진에어 — 겨울 북해도 대표 패키지.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://link.coupang.com/a/jnLr0BoFuS" target="_blank" rel="noopener noreferrer nofollow sponsored">북해도 특가 <span class="ad">제휴</span></a>
+            <a class="ibtn" href="https://youtube.com/shorts/it0AHNnAMV4" target="_blank" rel="noopener noreferrer">쇼츠</a>
+            <a class="ibtn" href="https://www.instagram.com/p/DgyfSm4gXhe/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="idx-card" data-no="001" data-cat="AI" data-keywords="AI 제품사진 크몽 상세페이지 누끼 스튜디오 부업">
+        <span class="idx-no">[001]</span>
+        <div class="idx-body">
+          <div class="idx-top"><span class="idx-cat c-ai">AI</span><span class="idx-date">12/11</span></div>
+          <h3>AI 제품사진 — 카메라 없이 3분</h3>
+          <p class="idx-desc">스튜디오 없이 제품 컷 완성 — 크몽 서비스 준비 중.</p>
+          <div class="idx-actions">
+            <a class="ibtn primary" href="https://www.instagram.com/p/DgyYtXVgRFi/" target="_blank" rel="noopener noreferrer">릴스</a>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+
+    <p class="idx-empty" id="idxEmpty" hidden><b id="idxEmptyTitle">찾는 결과가 없어요</b><br><span id="idxEmptySub">번호는 [001]~[023]까지예요. 다른 번호나 키워드로 검색해 보세요.</span></p>
+
+    <button class="idx-more" id="idxMore" type="button" aria-controls="idxList" aria-expanded="false">더 보기 · [015]~[001] 15개 펼치기 <span aria-hidden="true">▾</span></button>
+    <p class="idx-note">※ 번호는 릴스·쇼츠 회차와 같습니다. 새 편이 올라오면 [024]로 이어집니다.<br>※ 표시된 일부 버튼은 제휴 링크로, 구매 시 일정액의 수수료를 제공받을 수 있습니다.</p>
+  </section>
+
+  <!-- ══════════ 🎄 D-6 크리스마스 선물·홈파티 특가 3선 ══════════ -->
   <section id="xmas" class="xmas">
     <div class="section-head">
       <h2>🎄 D-6 크리스마스 선물·홈파티 특가 3선</h2>
@@ -864,8 +1313,9 @@
 </div>
 
 <script>
+  /* ① 오늘의 특가 · 여행 — 카테고리 필터 (+ 번호 인덱스의 '특가 섹션' 링크 연동) */
   (function () {
-    var chips = document.querySelectorAll('.chip');
+    var chips = document.querySelectorAll('#deals .chip');
     var deals = document.querySelectorAll('#dealList .deal');
     chips.forEach(function (chip) {
       chip.addEventListener('click', function () {
@@ -876,6 +1326,200 @@
         });
       });
     });
+    document.querySelectorAll('[data-dealc]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var target = document.querySelector('#deals .chip[data-filter="' + a.dataset.dealc + '"]');
+        if (target) target.click();
+      });
+    });
+  })();
+
+  /* ② 번호형 인덱스 — 번호·키워드 검색, 카테고리 필터, ?no=023 / #023 */
+  (function () {
+    var list = document.getElementById('idxList');
+    if (!list) return;
+    var cards = Array.prototype.slice.call(list.querySelectorAll('.idx-card'));
+    var input = document.getElementById('numInput');
+    var clearBtn = document.getElementById('numClear');
+    var chips = Array.prototype.slice.call(document.querySelectorAll('#idxChips .chip'));
+    var moreBtn = document.getElementById('idxMore');
+    var emptyEl = document.getElementById('idxEmpty');
+    var emptyTitle = document.getElementById('idxEmptyTitle');
+    var emptySub = document.getElementById('idxEmptySub');
+    var statusEl = document.getElementById('numStatus');
+    var hitEl = document.getElementById('numHit');
+    var hitText = document.getElementById('numHitText');
+    var hitClear = document.getElementById('numHitClear');
+    var INITIAL = 8;
+    var state = { q: '', cat: '전체', expanded: false, hit: null };
+
+    function pad(n) { return ('00' + n).slice(-3); }
+    function numOf(card) { return String(parseInt(card.dataset.no, 10)); }
+    function queryNumber(q) {
+      var c = String(q || '').replace(/[\s\[\]#]/g, '').replace(/^(no\.?|번호)/i, '');
+      if (/^\d{1,3}$/.test(c)) return String(parseInt(c, 10));
+      return null;
+    }
+    function haystack(card) {
+      return (card.dataset.no + ' ' + card.dataset.cat + ' ' + (card.dataset.keywords || '') + ' ' + card.textContent)
+        .toLowerCase().replace(/\s+/g, ' ');
+    }
+    function matchesQuery(card, q) {
+      if (!q) return true;
+      var qn = queryNumber(q);
+      if (qn !== null) return numOf(card) === qn;
+      var tokens = q.toLowerCase().replace(/[\[\]#]/g, ' ').split(/\s+/).filter(Boolean);
+      if (!tokens.length) return true;
+      var hay = haystack(card);
+      return tokens.every(function (t) {
+        if (/^\d{1,3}$/.test(t) && numOf(card) === String(parseInt(t, 10))) return true;
+        return hay.indexOf(t) !== -1;
+      });
+    }
+
+    function apply() {
+      var isDefault = !state.q.trim() && state.cat === '전체';
+      var total = 0, visible = 0, foundHit = false;
+      cards.forEach(function (card) {
+        var ok = (state.cat === '전체' || card.dataset.cat === state.cat) && matchesQuery(card, state.q);
+        if (ok) total++;
+        var show = ok && (!isDefault || state.expanded || visible < INITIAL);
+        if (show) visible++;
+        card.hidden = !show;
+        var isHit = state.hit !== null && numOf(card) === state.hit;
+        if (isHit) foundHit = true;
+        card.classList.toggle('is-hit', isHit);
+      });
+
+      clearBtn.hidden = !state.q;
+      moreBtn.hidden = !isDefault || total <= INITIAL;
+      moreBtn.setAttribute('aria-expanded', state.expanded ? 'true' : 'false');
+      moreBtn.innerHTML = state.expanded
+        ? '접기 <span aria-hidden="true">▴</span>'
+        : '더 보기 · [015]~[001] 15개 펼치기 <span aria-hidden="true">▾</span>';
+
+      if (state.hit !== null) {
+        hitEl.hidden = false;
+        hitText.textContent = foundHit
+          ? '번호 [' + pad(state.hit) + '] 카드를 찾았어요'
+          : '번호 [' + pad(state.hit) + '] 카드는 아직 없어요';
+      } else {
+        hitEl.hidden = true;
+      }
+
+      if (state.hit === null && !isDefault) {
+        statusEl.hidden = false;
+        var label = state.q.trim() ? '‘' + state.q.trim() + '’' : state.cat;
+        statusEl.textContent = label + ' · ' + total + '개' + (total ? '' : ' — 다른 번호나 키워드로 찾아보세요');
+      } else {
+        statusEl.hidden = true;
+      }
+
+      emptyEl.hidden = total !== 0;
+      if (total === 0) {
+        emptyTitle.textContent = state.hit !== null
+          ? '번호 [' + pad(state.hit) + '] 카드를 찾지 못했어요'
+          : '‘' + state.q.trim() + '’에 맞는 카드가 없어요';
+        emptySub.textContent = '번호는 [001]~[023]까지예요. 다른 번호나 키워드로 검색해 보세요.';
+      }
+    }
+
+    function setChip(name) {
+      chips.forEach(function (c) { c.classList.toggle('is-on', c.dataset.ncat === name); });
+      state.cat = name;
+    }
+
+    function clearUrlNo() {
+      try {
+        var u = new URL(window.location.href);
+        if (u.searchParams.has('no') || u.searchParams.has('num')) {
+          u.searchParams.delete('no'); u.searchParams.delete('num');
+          history.replaceState(null, '', u.pathname + u.search + u.hash);
+        }
+        if (/^#(\[?0*\d{1,3}\]?|no\.?0*\d{1,3})$/i.test(u.hash)) {
+          history.replaceState(null, '', u.pathname + u.search);
+        }
+      } catch (e) {}
+    }
+
+    function jumpToNumber(v) {
+      var n = String(parseInt(v, 10));
+      if (!/^\d+$/.test(n)) return;
+      state.q = pad(n);
+      state.hit = n;
+      input.value = state.q;
+      setChip('전체');
+      apply();
+      var target = null;
+      cards.forEach(function (c) { if (numOf(c) === n) target = c; });
+      if (target) {
+        setTimeout(function () { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 150);
+      }
+    }
+
+    function readUrlNumber() {
+      var v = null;
+      try {
+        var params = new URLSearchParams(window.location.search);
+        v = params.get('no') || params.get('num');
+      } catch (e) {}
+      if (!v) {
+        var h = window.location.hash || '';
+        var m = h.match(/^#\[?0*(\d{1,3})\]?$/) || h.match(/^#no\.?0*(\d{1,3})$/i);
+        if (m) v = m[1];
+      }
+      if (v !== null && /^\s*\[?\s*0*\d{1,3}\s*\]?\s*$/.test(String(v))) return String(v).replace(/\D/g, '');
+      return null;
+    }
+
+    input.addEventListener('input', function () {
+      state.q = input.value;
+      state.hit = null;
+      clearUrlNo();
+      apply();
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        var qn = queryNumber(input.value);
+        state.q = input.value;
+        state.hit = qn;
+        apply();
+        var target = null;
+        if (qn) cards.forEach(function (c) { if (numOf(c) === qn) target = c; });
+        if (target) setTimeout(function () { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 100);
+        input.blur();
+      } else if (e.key === 'Escape') {
+        input.value = ''; state.q = ''; state.hit = null; clearUrlNo(); apply();
+      }
+    });
+    clearBtn.addEventListener('click', function () {
+      input.value = ''; state.q = ''; state.hit = null; clearUrlNo(); apply(); input.focus();
+    });
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        state.hit = null;
+        clearUrlNo();
+        setChip(chip.dataset.ncat);
+        apply();
+      });
+    });
+    moreBtn.addEventListener('click', function () {
+      state.expanded = !state.expanded;
+      apply();
+    });
+    hitClear.addEventListener('click', function () {
+      input.value = ''; state.q = ''; state.hit = null; state.expanded = false;
+      clearUrlNo();
+      setChip('전체');
+      apply();
+    });
+    window.addEventListener('hashchange', function () {
+      var n = readUrlNumber();
+      if (n) jumpToNumber(n);
+    });
+
+    var initNo = readUrlNumber();
+    if (initNo) { jumpToNumber(initNo); } else { apply(); }
   })();
 </script>
 </body>
